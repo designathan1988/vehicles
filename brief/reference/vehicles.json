@@ -1,0 +1,1331 @@
+{
+ "units": "metres",
+ "axes": "Y up, the vehicle looks to +Z, its left (the driver's side) is +X, the kerb side is -X; origin at the middle of its length and width, on the road",
+ "tolerance_m": {
+  "length": 0.03,
+  "width": 0.03,
+  "height": 0.03,
+  "hub": 0.01
+ },
+ "open_deg": {
+  "side_door": 66,
+  "hood": 66,
+  "trunk": 66,
+  "tailgate": 90,
+  "dropgate": 90,
+  "cargo_leaf": 90
+ },
+ "fleet_tags": {
+  "0": "fixed",
+  "1": "paint",
+  "2": "head_lamp",
+  "3": "tail_and_brake_lamp",
+  "4": "glass",
+  "5": "destination_sign",
+  "6": "roof_paint",
+  "7": "gloss_black",
+  "8": "turn_lamp_left",
+  "9": "turn_lamp_right",
+  "10": "cabin_inside",
+  "11": "cabin_inside_lit_at_night",
+  "12": "reversing_lamp",
+  "13": "plate"
+ },
+ "fleet_limbs": {
+  "0": "does not move",
+  "1": "wheel that only rolls; TEXCOORD_0 = (hub y, hub z)",
+  "2": "side door hung at its front edge; TEXCOORD_0 = (hinge x, hinge z)",
+  "3": "side door hung at its back edge; TEXCOORD_0 = (hinge x, hinge z)",
+  "4": "turn lamp lens; TEXCOORD_0 = (its middle x, its middle y)",
+  "5": "hood; TEXCOORD_0 = (hinge y, hinge z)",
+  "6": "trunk lid; TEXCOORD_0 = (hinge y, hinge z)",
+  "7": "tailgate; TEXCOORD_0 = (hinge y, hinge z)",
+  "8": "pick-up drop gate; TEXCOORD_0 = (hinge y, hinge z)",
+  "9": "rear door leaf of a van; TEXCOORD_0 = (hinge x, hinge z)"
+ },
+ "truck_rear_leaves": "TEXCOORD_0 = (hinge x, hinge z), TEXCOORD_1 = (-1.5708, 2): both leaves open with the door's own signal",
+ "who_opens": "cars: only the front door of the kerb side carries 2; buses: every leaf of the kerb side carries 2 (hung at its front edge) or 3 (at its back edge); the game opens at once all that carry 2 or 3",
+ "steered_wheel": "TEXCOORD_0 = (hub y, hub z), TEXCOORD_1 = (hub x, minus the wheelbase): it rolls and steers",
+ "bases": [
+  {
+   "base": "sedan",
+   "family": "car",
+   "length_m": 4.63,
+   "width_m": 1.78,
+   "height_m": 1.455,
+   "clearance_m": 0.15,
+   "floor_m": 0.3,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.7675,
+      0.3298,
+      1.38
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.7675,
+      0.3298,
+      1.38
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.77,
+      0.3298,
+      -1.32
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.77,
+      0.3298,
+      -1.32
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr",
+    "door_rl",
+    "door_rr"
+   ],
+   "panels": [
+    "hood",
+    "trunk"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front",
+    "seat_rear_l",
+    "seat_rear_c",
+    "seat_rear_r"
+   ],
+   "seat_clips": {
+    "seat_driver": "carDrive",
+    "seat_front": "carRide",
+    "seat_rear_l": "carRearRide",
+    "seat_rear_c": "carRearRide",
+    "seat_rear_r": "carRearRide"
+   },
+   "today": {
+    "side_profile_z_y_m": [
+     [
+      2.315,
+      0.7049
+     ],
+     [
+      2.215,
+      0.765
+     ],
+     [
+      2.015,
+      0.812
+     ],
+     [
+      1.715,
+      0.856
+     ],
+     [
+      1.4149,
+      0.89
+     ],
+     [
+      1.145,
+      0.92
+     ],
+     [
+      0.7649,
+      1.1601
+     ],
+     [
+      0.3648,
+      1.375
+     ],
+     [
+      0.1648,
+      1.43
+     ],
+     [
+      -0.1352,
+      1.455
+     ],
+     [
+      -0.4852,
+      1.4431
+     ],
+     [
+      -0.8348,
+      1.385
+     ],
+     [
+      -1.2348,
+      1.235
+     ],
+     [
+      -1.6552,
+      1.0499
+     ],
+     [
+      -1.9349,
+      1.04
+     ],
+     [
+      -2.2349,
+      1.02
+     ],
+     [
+      -2.315,
+      0.99
+     ]
+    ],
+    "door_edges_z_m": [
+     0.9552,
+     -0.125,
+     -1.0149
+    ],
+    "driver_hip_about_m": [
+     0.365,
+     0.483,
+     0.332
+    ],
+    "rear_row_hip_z_about_m": -0.5225
+   },
+   "triangles_most": {
+    "close": 120000,
+    "near": 15000,
+    "medium": 2000,
+    "far": 300,
+    "distant": 60
+   }
+  },
+  {
+   "base": "hatch",
+   "family": "car",
+   "length_m": 4.015,
+   "width_m": 1.72,
+   "height_m": 1.47,
+   "clearance_m": 0.15,
+   "floor_m": 0.3,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.7425,
+      0.3184,
+      1.1775
+     ],
+     "radius_m": 0.3184,
+     "width_m": 0.205,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.7425,
+      0.3184,
+      1.1775
+     ],
+     "radius_m": 0.3184,
+     "width_m": 0.205,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.7425,
+      0.3184,
+      -1.3525
+     ],
+     "radius_m": 0.3184,
+     "width_m": 0.205,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.7425,
+      0.3184,
+      -1.3525
+     ],
+     "radius_m": 0.3184,
+     "width_m": 0.205,
+     "twin_m": 0
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr",
+    "door_rl",
+    "door_rr"
+   ],
+   "panels": [
+    "hood",
+    "tailgate"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front",
+    "seat_rear_l",
+    "seat_rear_c",
+    "seat_rear_r"
+   ],
+   "seat_clips": {
+    "seat_driver": "carDrive",
+    "seat_front": "carRide",
+    "seat_rear_l": "carRearRide",
+    "seat_rear_c": "carRearRide",
+    "seat_rear_r": "carRearRide"
+   },
+   "today": {
+    "side_profile_z_y_m": [
+     [
+      2.0075,
+      0.7
+     ],
+     [
+      1.9075,
+      0.775
+     ],
+     [
+      1.7076,
+      0.85
+     ],
+     [
+      1.4077,
+      0.9149
+     ],
+     [
+      1.0776,
+      0.9651
+     ],
+     [
+      0.7376,
+      1.2
+     ],
+     [
+      0.3874,
+      1.4
+     ],
+     [
+      0.1574,
+      1.455
+     ],
+     [
+      -0.0923,
+      1.47
+     ],
+     [
+      -0.6926,
+      1.455
+     ],
+     [
+      -1.1925,
+      1.415
+     ],
+     [
+      -1.4924,
+      1.375
+     ],
+     [
+      -1.5626,
+      1.3301
+     ],
+     [
+      -1.7827,
+      1.03
+     ],
+     [
+      -1.9123,
+      1.0
+     ],
+     [
+      -2.0075,
+      0.9401
+     ]
+    ],
+    "door_edges_z_m": [
+     0.7677,
+     -0.2626,
+     -1.0226
+    ],
+    "driver_hip_about_m": [
+     0.35,
+     0.483,
+     0.2646
+    ],
+    "rear_row_hip_z_about_m": -0.5899
+   },
+   "triangles_most": {
+    "close": 120000,
+    "near": 15000,
+    "medium": 2000,
+    "far": 300,
+    "distant": 60
+   }
+  },
+  {
+   "base": "suv",
+   "family": "car",
+   "length_m": 4.404,
+   "width_m": 1.855,
+   "height_m": 1.685,
+   "clearance_m": 0.2,
+   "floor_m": 0.35,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.7925,
+      0.3705,
+      1.322
+     ],
+     "radius_m": 0.3705,
+     "width_m": 0.235,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.7925,
+      0.3705,
+      1.322
+     ],
+     "radius_m": 0.3705,
+     "width_m": 0.235,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.7925,
+      0.3705,
+      -1.314
+     ],
+     "radius_m": 0.3705,
+     "width_m": 0.235,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.7925,
+      0.3705,
+      -1.314
+     ],
+     "radius_m": 0.3705,
+     "width_m": 0.235,
+     "twin_m": 0
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr",
+    "door_rl",
+    "door_rr"
+   ],
+   "panels": [
+    "hood",
+    "tailgate"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front",
+    "seat_rear_l",
+    "seat_rear_c",
+    "seat_rear_r"
+   ],
+   "seat_clips": {
+    "seat_driver": "carDrive",
+    "seat_front": "carRide",
+    "seat_rear_l": "carRearRide",
+    "seat_rear_c": "carRearRide",
+    "seat_rear_r": "carRearRide"
+   },
+   "today": {
+    "side_profile_z_y_m": [
+     [
+      2.202,
+      0.87
+     ],
+     [
+      2.1122,
+      0.9449
+     ],
+     [
+      1.9021,
+      1.0
+     ],
+     [
+      1.552,
+      1.045
+     ],
+     [
+      1.1719,
+      1.085
+     ],
+     [
+      0.8319,
+      1.3551
+     ],
+     [
+      0.4818,
+      1.595
+     ],
+     [
+      0.2519,
+      1.6601
+     ],
+     [
+      -0.048,
+      1.685
+     ],
+     [
+      -0.798,
+      1.6799
+     ],
+     [
+      -1.3978,
+      1.6451
+     ],
+     [
+      -1.6982,
+      1.605
+     ],
+     [
+      -1.7682,
+      1.5549
+     ],
+     [
+      -1.9629,
+      1.1701
+     ],
+     [
+      -2.0879,
+      1.135
+     ],
+     [
+      -2.202,
+      1.07
+     ]
+    ],
+    "door_edges_z_m": [
+     0.8619,
+     -0.1378,
+     -0.9381
+    ],
+    "driver_hip_about_m": [
+     0.3838,
+     0.533,
+     0.3589
+    ],
+    "rear_row_hip_z_about_m": -0.4956
+   },
+   "triangles_most": {
+    "close": 120000,
+    "near": 15000,
+    "medium": 2000,
+    "far": 300,
+    "distant": 60
+   }
+  },
+  {
+   "base": "van",
+   "family": "car",
+   "length_m": 5.048,
+   "width_m": 2.07,
+   "height_m": 2.303,
+   "clearance_m": 0.25,
+   "floor_m": 0.4,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.875,
+      0.3494,
+      1.644
+     ],
+     "radius_m": 0.3494,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.875,
+      0.3494,
+      1.644
+     ],
+     "radius_m": 0.3494,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.875,
+      0.3494,
+      -1.538
+     ],
+     "radius_m": 0.3494,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.875,
+      0.3494,
+      -1.538
+     ],
+     "radius_m": 0.3494,
+     "width_m": 0.225,
+     "twin_m": 0
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr",
+    "door_slide_r"
+   ],
+   "panels": [
+    "hood",
+    "cargo_l",
+    "cargo_r"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front"
+   ],
+   "seat_clips": {
+    "seat_driver": "cabDrive",
+    "seat_front": "cabRide"
+   },
+   "today": {
+    "side_profile_z_y_m": [
+     [
+      2.524,
+      1.0
+     ],
+     [
+      2.424,
+      1.0801
+     ],
+     [
+      2.1742,
+      1.1699
+     ],
+     [
+      1.844,
+      1.2701
+     ],
+     [
+      1.424,
+      1.7001
+     ],
+     [
+      1.004,
+      2.1001
+     ],
+     [
+      0.7739,
+      2.2201
+     ],
+     [
+      0.424,
+      2.2949
+     ],
+     [
+      0.0242,
+      2.303
+     ],
+     [
+      -2.0762,
+      2.28
+     ],
+     [
+      -2.3761,
+      2.2399
+     ],
+     [
+      -2.476,
+      2.1899
+     ],
+     [
+      -2.524,
+      2.1001
+     ]
+    ],
+    "door_edges_z_m": [
+     1.6154,
+     0.4796
+    ],
+    "driver_hip_about_m": [
+     0.4375,
+     0.875,
+     1.031
+    ],
+    "rear_row_hip_z_about_m": null
+   },
+   "triangles_most": {
+    "close": 120000,
+    "near": 15000,
+    "medium": 2000,
+    "far": 300,
+    "distant": 60
+   }
+  },
+  {
+   "base": "pickup",
+   "family": "car",
+   "length_m": 5.325,
+   "width_m": 1.855,
+   "height_m": 1.815,
+   "clearance_m": 0.31,
+   "floor_m": 0.46,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.775,
+      0.3876,
+      1.6775
+     ],
+     "radius_m": 0.3876,
+     "width_m": 0.265,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.775,
+      0.3876,
+      1.6775
+     ],
+     "radius_m": 0.3876,
+     "width_m": 0.265,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.775,
+      0.3876,
+      -1.4075
+     ],
+     "radius_m": 0.3876,
+     "width_m": 0.265,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.775,
+      0.3876,
+      -1.4075
+     ],
+     "radius_m": 0.3876,
+     "width_m": 0.265,
+     "twin_m": 0
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr",
+    "door_rl",
+    "door_rr"
+   ],
+   "panels": [
+    "hood",
+    "dropgate"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front",
+    "seat_rear_l",
+    "seat_rear_c",
+    "seat_rear_r"
+   ],
+   "seat_clips": {
+    "seat_driver": "cabDrive",
+    "seat_front": "cabRide",
+    "seat_rear_l": "cabRide",
+    "seat_rear_c": "cabRide",
+    "seat_rear_r": "cabRide"
+   },
+   "today": {
+    "side_profile_z_y_m": [
+     [
+      2.6625,
+      1.0001
+     ],
+     [
+      2.5826,
+      1.06
+     ],
+     [
+      2.3627,
+      1.1001
+     ],
+     [
+      1.8627,
+      1.1451
+     ],
+     [
+      1.3025,
+      1.2001
+     ],
+     [
+      0.9425,
+      1.4651
+     ],
+     [
+      0.5826,
+      1.6999
+     ],
+     [
+      0.3626,
+      1.7751
+     ],
+     [
+      0.0122,
+      1.815
+     ],
+     [
+      -0.5373,
+      1.8119
+     ],
+     [
+      -0.7977,
+      1.79
+     ],
+     [
+      -0.8307,
+      1.7651
+     ],
+     [
+      -0.8525,
+      1.6999
+     ],
+     [
+      -0.8786,
+      1.3999
+     ],
+     [
+      -0.8946,
+      1.354
+     ],
+     [
+      -0.9053,
+      1.3409
+     ],
+     [
+      -2.6625,
+      1.3409
+     ]
+    ],
+    "door_edges_z_m": [
+     1.2125,
+     0.2024,
+     -0.7577
+    ],
+    "driver_hip_about_m": [
+     0.3838,
+     0.935,
+     0.4895
+    ],
+    "rear_row_hip_z_about_m": -0.385
+   },
+   "triangles_most": {
+    "close": 120000,
+    "near": 15000,
+    "medium": 2000,
+    "far": 300,
+    "distant": 60
+   }
+  },
+  {
+   "base": "wagon",
+   "family": "car",
+   "length_m": 4.63,
+   "width_m": 1.78,
+   "height_m": 1.455,
+   "clearance_m": 0.15,
+   "floor_m": 0.3,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.7675,
+      0.3298,
+      1.38
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.7675,
+      0.3298,
+      1.38
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.77,
+      0.3298,
+      -1.32
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.77,
+      0.3298,
+      -1.32
+     ],
+     "radius_m": 0.3298,
+     "width_m": 0.225,
+     "twin_m": 0
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr",
+    "door_rl",
+    "door_rr"
+   ],
+   "panels": [
+    "hood",
+    "tailgate"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front",
+    "seat_rear_l",
+    "seat_rear_c",
+    "seat_rear_r"
+   ],
+   "seat_clips": {
+    "seat_driver": "carDrive",
+    "seat_front": "carRide",
+    "seat_rear_l": "carRearRide",
+    "seat_rear_c": "carRearRide",
+    "seat_rear_r": "carRearRide"
+   },
+   "today": {
+    "side_profile_z_y_m": [
+     [
+      2.315,
+      0.7049
+     ],
+     [
+      2.215,
+      0.765
+     ],
+     [
+      2.015,
+      0.812
+     ],
+     [
+      1.715,
+      0.856
+     ],
+     [
+      1.4149,
+      0.89
+     ],
+     [
+      1.145,
+      0.92
+     ],
+     [
+      0.7649,
+      1.1601
+     ],
+     [
+      0.3648,
+      1.375
+     ],
+     [
+      0.1648,
+      1.43
+     ],
+     [
+      -0.1352,
+      1.455
+     ],
+     [
+      -0.9848,
+      1.445
+     ],
+     [
+      -1.5848,
+      1.41
+     ],
+     [
+      -1.7849,
+      1.3801
+     ],
+     [
+      -1.8548,
+      1.335
+     ],
+     [
+      -2.0849,
+      1.04
+     ],
+     [
+      -2.2048,
+      1.0101
+     ],
+     [
+      -2.315,
+      0.95
+     ]
+    ],
+    "door_edges_z_m": [
+     0.9552,
+     -0.125,
+     -1.0149
+    ],
+    "driver_hip_about_m": [
+     0.365,
+     0.483,
+     0.332
+    ],
+    "rear_row_hip_z_about_m": -0.5225
+   },
+   "triangles_most": {
+    "close": 120000,
+    "near": 15000,
+    "medium": 2000,
+    "far": 300,
+    "distant": 60
+   }
+  },
+  {
+   "base": "bus",
+   "family": "bus",
+   "length_m": 12.5,
+   "width_m": 2.545,
+   "height_m": 2.99,
+   "clearance_m": 0.232,
+   "floor_m": 0.37,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      1.0505,
+      0.5217,
+      3.407
+     ],
+     "radius_m": 0.5217,
+     "width_m": 0.295,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -1.0505,
+      0.5217,
+      3.407
+     ],
+     "radius_m": 0.5217,
+     "width_m": 0.295,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.9105,
+      0.5217,
+      -2.543
+     ],
+     "radius_m": 0.5217,
+     "width_m": 0.63,
+     "twin_m": 0.335
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.9105,
+      0.5217,
+      -2.543
+     ],
+     "radius_m": 0.5217,
+     "width_m": 0.63,
+     "twin_m": 0.335
+    }
+   ],
+   "doors": [
+    "door_bus_1",
+    "door_bus_2"
+   ],
+   "panels": [
+    "engine_lid"
+   ],
+   "seats": [
+    "seat_driver"
+   ],
+   "seat_clips": {
+    "seat_driver": "cabDrive",
+    "seat_NN": "chairSit"
+   },
+   "today": {
+    "doorway_wide_m": 1.1,
+    "kerb_side": "-X"
+   },
+   "triangles_most": {
+    "close": 160000,
+    "near": 20000,
+    "medium": 3000,
+    "far": 600,
+    "distant": 200
+   }
+  },
+  {
+   "base": "truck",
+   "family": "truck",
+   "length_m": 8.485,
+   "width_m": 2.19,
+   "height_m": 3.1,
+   "clearance_m": 0.25,
+   "floor_m": 1.0,
+   "wheels": [
+    {
+     "node": "wheel_fl",
+     "hub_m": [
+      0.8915,
+      0.3985,
+      2.9825
+     ],
+     "radius_m": 0.3985,
+     "width_m": 0.235,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_fr",
+     "hub_m": [
+      -0.8915,
+      0.3985,
+      2.9825
+     ],
+     "radius_m": 0.3985,
+     "width_m": 0.235,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_rl",
+     "hub_m": [
+      0.8375,
+      0.3985,
+      -1.6175
+     ],
+     "radius_m": 0.3985,
+     "width_m": 0.515,
+     "twin_m": 0.28
+    },
+    {
+     "node": "wheel_rr",
+     "hub_m": [
+      -0.8375,
+      0.3985,
+      -1.6175
+     ],
+     "radius_m": 0.3985,
+     "width_m": 0.515,
+     "twin_m": 0.28
+    }
+   ],
+   "doors": [
+    "door_fl",
+    "door_fr"
+   ],
+   "panels": [
+    "cargo_l",
+    "cargo_r"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_front"
+   ],
+   "seat_clips": {
+    "seat_driver": "cabDrive",
+    "seat_front": "cabRide"
+   },
+   "today": {
+    "cab_width_m": 2.115,
+    "cab_top_m": 2.452,
+    "box_m": {
+     "length": 5.986,
+     "width": 2.19,
+     "bottom": 0.869,
+     "top": 3.1
+    }
+   },
+   "triangles_most": {
+    "close": 130000,
+    "near": 15000,
+    "medium": 2500,
+    "far": 400,
+    "distant": 150
+   }
+  },
+  {
+   "base": "moto",
+   "family": "moto",
+   "length_m": 2.1,
+   "width_m": 0.8,
+   "height_m": 1.15,
+   "clearance_m": 0.12,
+   "floor_m": 0,
+   "wheels": [
+    {
+     "node": "wheel_f",
+     "hub_m": [
+      0,
+      0.3086,
+      0.6555
+     ],
+     "radius_m": 0.3086,
+     "width_m": 0.08,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_r",
+     "hub_m": [
+      0,
+      0.3096,
+      -0.6555
+     ],
+     "radius_m": 0.3096,
+     "width_m": 0.09,
+     "twin_m": 0
+    }
+   ],
+   "doors": [],
+   "panels": [],
+   "seats": [
+    "seat_driver"
+   ],
+   "seat_clips": {
+    "seat_driver": "motoRide"
+   },
+   "today": {
+    "driver_hip_m": [
+     0,
+     0.86,
+     -0.24
+    ],
+    "grips_from_hip_m": [
+     0.31,
+     0.2,
+     0.52
+    ]
+   },
+   "triangles_most": {
+    "close": 70000,
+    "near": 7000,
+    "medium": 1000,
+    "far": 150,
+    "distant": 80
+   }
+  },
+  {
+   "base": "bicycle",
+   "family": "bicycle",
+   "length_m": 1.71,
+   "width_m": 0.65,
+   "height_m": 1.15,
+   "clearance_m": 0.12,
+   "floor_m": 0,
+   "wheels": [
+    {
+     "node": "wheel_f",
+     "hub_m": [
+      0,
+      0.3294,
+      0.525
+     ],
+     "radius_m": 0.3294,
+     "width_m": 0.05,
+     "twin_m": 0
+    },
+    {
+     "node": "wheel_r",
+     "hub_m": [
+      0,
+      0.3294,
+      -0.525
+     ],
+     "radius_m": 0.3294,
+     "width_m": 0.05,
+     "twin_m": 0
+    }
+   ],
+   "doors": [],
+   "panels": [],
+   "seats": [
+    "seat_driver"
+   ],
+   "seat_clips": {
+    "seat_driver": "bikePedal"
+   },
+   "today": {
+    "driver_hip_m": [
+     0,
+     0.98,
+     -0.22
+    ],
+    "grips_from_hip_m": [
+     0.27,
+     0.1,
+     0.52
+    ]
+   },
+   "triangles_most": {
+    "close": 30000,
+    "near": 3000,
+    "medium": 700,
+    "far": 300,
+    "distant": 120
+   }
+  }
+ ],
+ "rail_car": {
+  "note": "optional, last: trams and trains are plain boxes today",
+  "length_m": 17.5,
+  "width_m": 2.9,
+  "bottom_m": 0.55,
+  "body_height_m": 3.6,
+  "pitch_m": 18,
+  "gauge_m": 1.435
+ }
+}

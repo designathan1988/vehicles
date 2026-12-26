@@ -1,0 +1,35 @@
+// Everything the page says, in Portuguese and in English.
+export const words = {
+  pt: {
+    fleet: 'Veículos', g_cars: 'Carros', g_two: 'Duas rodas', g_heavy: 'Ônibus e caminhões', g_rail: 'Trilhos', g_air: 'Ar', g_water: 'Água',
+    b_hatch: 'Hatch', b_sedan: 'Sedã', b_wagon: 'Perua', b_suv: 'SUV', b_pickup: 'Picape', b_van: 'Van', b_moto: 'Moto', b_bicycle: 'Bicicleta', b_bus: 'Ônibus', b_coach: 'Ônibus rodoviário', b_truck: 'Caminhão', b_truck_garbage: 'Caminhão de lixo', b_truck_fire: 'Bombeiros', b_metro: 'Metrô', b_tram: 'Bonde', b_train: 'Trem', b_light_plane: 'Avião leve', b_airliner: 'Avião comercial', b_helicopter: 'Helicóptero', b_motor_boat: 'Lancha', b_ferry: 'Balsa', b_container_ship: 'Navio de contêineres',
+    n_door: 'porta', n_glass: 'vidro', n_seat: 'banco', n_l: 'esq.', n_r: 'dir.', n_fl: 'diant. esq.', n_fr: 'diant. dir.', n_rl: 'tras. esq.', n_rr: 'tras. dir.', n_rear: 'traseira', n_front: 'dianteira', n_side: 'lateral', n_cargo: 'carga', n_slide: 'de correr', n_ramp: 'rampa', n_gear: 'trem de pouso', n_nose: 'dianteiro', n_flap: 'flape', n_aileron: 'aileron', n_elevator: 'profundor', n_rudder: 'leme', n_hatch: 'escotilha', n_passenger: 'passageiro', n_bus: 'ônibus', n_cab: 'cabine', n_c: 'meio', n_leaf: 'folha', n_exit: 'saída de emergência', n_stick: 'manche', n_collective: 'alavanca do coletivo', n_oil: 'tampa do óleo', n_row: 'fileira', dropgate: 'Tampa da caçamba',
+    loading: 'Carregando o veículo', views: 'Vistas', open: 'Abrir', lights: 'Luzes', look: 'Aparência', people: 'Pessoas', motion: 'Movimento', data: 'Dados',
+    outside: 'Por fora', inside: 'Sentar dentro', front34: 'Frente', rear34: 'Traseira', profile: 'Perfil', nose: 'Farol de perto', tail: 'Lanterna de perto', wheel: 'Roda', engine: 'Motor', trunk: 'Porta-malas', top: 'De cima',
+    driver: 'Motorista', front: 'Passageiro', rear_l: 'Atrás, esquerda', rear_c: 'Atrás, meio', rear_r: 'Atrás, direita',
+    place: 'Lugar', street: 'Rua', day: 'Dia', car_cab: 'com cabine', car_middle: 'do meio', studio: 'Estúdio', dusk: 'Entardecer', night: 'Noite', zebra: 'Listras de reflexo',
+    allOpen: 'Abrir tudo', allShut: 'Fechar tudo', door_fl: 'Porta do motorista', door_fr: 'Porta do passageiro', door_rl: 'Porta traseira esq.', door_rr: 'Porta traseira dir.', glass_fl: 'Vidro motorista', glass_fr: 'Vidro passageiro', glass_rl: 'Vidro tras. esq.', glass_rr: 'Vidro tras. dir.', hood: 'Capô', tailgate: 'Tampa traseira', doors: 'Portas e tampas', glasses: 'Vidros',
+    low: 'Farol baixo', high: 'Farol alto', drl: 'Luz diurna', tail_: 'Lanterna e placa', brake: 'Freio', left: 'Seta esquerda', right: 'Seta direita', hazard: 'Pisca-alerta', reverse: 'Ré', fog: 'Neblina traseira', cabin: 'Luz interna', panel: 'Painel', allOff: 'Apagar tudo',
+    paint: 'Cor', finish: 'Tipo de pintura', solid: 'Sólida', metallic: 'Metálica', pearl: 'Perolizada', matte: 'Fosca', rims: 'Rodas', cabinLook: 'Interior', plate: 'Placa', dirt: 'Sujeira', rain: 'Chuva', custom: 'Outra cor', weather: 'Tempo e uso',
+    nobody: 'Ninguém', m: 'Homem', f: 'Mulher', c: 'Criança', enter: 'Entrar', exit: 'Sair', peopleNote: 'Escolha quem senta em cada banco. "Entrar" e "Sair" tocam o movimento com a porta.',
+    speed: 'Velocidade', steer: 'Esterço', bounce: 'Suspensão', wipers: 'Limpadores', on: 'Ligar', off: 'Desligar',
+    level: 'Nível de distância', close: 'Até 12 m', near: 'Até 95 m', medium: 'Até 260 m', far: 'Até 525 m', distant: 'Até 900 m', triangles: 'Triângulos', draws: 'Desenhos', fps: 'Quadros por segundo aqui', size: 'Comprimento × largura × altura', crowd: 'Rua com 60 veículos', crowdOff: 'Voltar a um veículo',
+    levelNote: 'Do nível "até 260 m" em diante, o jogo desenha uma malha só, com cor nos cantos.', hint: 'Arraste para girar. Role para aproximar.', hintIn: 'Arraste para olhar em volta.', language: 'English', failed: 'Não consegui carregar o veículo. Recarregue a página.'
+  },
+  en: {
+    fleet: 'Vehicles', g_cars: 'Cars', g_two: 'Two wheels', g_heavy: 'Buses and trucks', g_rail: 'Rail', g_air: 'Air', g_water: 'Water',
+    b_hatch: 'Hatchback', b_sedan: 'Sedan', b_wagon: 'Wagon', b_suv: 'SUV', b_pickup: 'Pickup', b_van: 'Van', b_moto: 'Motorcycle', b_bicycle: 'Bicycle', b_bus: 'City bus', b_coach: 'Coach', b_truck: 'Truck', b_truck_garbage: 'Garbage truck', b_truck_fire: 'Fire engine', b_metro: 'Metro', b_tram: 'Tram', b_train: 'Train', b_light_plane: 'Light aircraft', b_airliner: 'Airliner', b_helicopter: 'Helicopter', b_motor_boat: 'Motor boat', b_ferry: 'Ferry', b_container_ship: 'Container ship',
+    n_l: 'left', n_r: 'right', n_fl: 'front left', n_fr: 'front right', n_rl: 'rear left', n_rr: 'rear right', n_c: 'middle', dropgate: 'Drop gate',
+    loading: 'Loading the vehicle', views: 'Views', open: 'Open', lights: 'Lights', look: 'Look', people: 'People', motion: 'Motion', data: 'Data',
+    outside: 'From outside', inside: 'Sit inside', front34: 'Front', rear34: 'Rear', profile: 'Side', nose: 'Headlamp', tail: 'Tail lamp', wheel: 'Wheel', engine: 'Engine', trunk: 'Load bay', top: 'From above',
+    driver: 'Driver', front: 'Passenger', rear_l: 'Rear left', rear_c: 'Rear middle', rear_r: 'Rear right',
+    place: 'Place', street: 'Street', day: 'Day', car_cab: 'driving car', car_middle: 'middle car', studio: 'Studio', dusk: 'Dusk', night: 'Night', zebra: 'Reflection stripes',
+    allOpen: 'Open all', allShut: 'Close all', door_fl: "Driver's door", door_fr: "Passenger's door", door_rl: 'Rear left door', door_rr: 'Rear right door', glass_fl: "Driver's window", glass_fr: "Passenger's window", glass_rl: 'Rear left window', glass_rr: 'Rear right window', hood: 'Hood', tailgate: 'Tailgate', doors: 'Doors and lids', glasses: 'Windows',
+    low: 'Low beam', high: 'High beam', drl: 'Daytime light', tail_: 'Tail and plate', brake: 'Brake', left: 'Left turn', right: 'Right turn', hazard: 'Hazard', reverse: 'Reverse', fog: 'Rear fog', cabin: 'Cabin light', panel: 'Instruments', allOff: 'All off',
+    paint: 'Colour', finish: 'Paint type', solid: 'Solid', metallic: 'Metallic', pearl: 'Pearl', matte: 'Matte', rims: 'Wheels', cabinLook: 'Cabin', plate: 'Plate', dirt: 'Dirt', rain: 'Rain', custom: 'Another colour', weather: 'Weather and use',
+    nobody: 'Nobody', m: 'Man', f: 'Woman', c: 'Child', enter: 'Get in', exit: 'Get out', peopleNote: 'Choose who sits in each seat. "Get in" and "Get out" play the movement with the door.',
+    speed: 'Speed', steer: 'Steering', bounce: 'Suspension', wipers: 'Wipers', on: 'On', off: 'Off',
+    level: 'Distance level', close: 'To 12 m', near: 'To 95 m', medium: 'To 260 m', far: 'To 525 m', distant: 'To 900 m', triangles: 'Triangles', draws: 'Draws', fps: 'Frames per second here', size: 'Length × width × height', crowd: 'Street with 60 vehicles', crowdOff: 'Back to one vehicle',
+    levelNote: 'From "to 260 m" on, the game draws a single mesh with colours at its corners.', hint: 'Drag to turn. Scroll to come closer.', hintIn: 'Drag to look around.', language: 'Português', failed: 'The vehicle did not load. Reload the page.'
+  }
+};

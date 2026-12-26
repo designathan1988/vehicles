@@ -1,0 +1,9 @@
+__pycache__/
+*.so
+/tools/
+# made by the generator: build.py and export.py write them again
+/studio/work/
+# Adobe Mixamo: raw files must not be passed on; studio/sources/mocap/fetch.sh gets them
+/studio/sources/mocap/car.pkl
+/studio/sources/mocap/double-agent/
+/studio/sources/mocap/mixamo-hf/

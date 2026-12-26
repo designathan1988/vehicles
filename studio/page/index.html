@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio de veículos</title>
+<meta name="claude:search" content="A 3D vehicle viewer for a city-building game. The visitor turns the car, opens doors, windows, hood and tailgate, switches every lamp, changes paint, wheels, cabin, plate, rain and dirt, sits inside, puts people in the seats and watches them get in and out. Full-screen 3D stage with a control panel in Portuguese or English.">
+<link rel="stylesheet" href="studio.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+<main id="stage" aria-label="Veículo em 3D"></main>
+<header>
+  <h1 id="name">Cauré Lume</h1>
+  <p id="facts"></p>
+</header>
+<p id="wait"><span data-t="loading">Carregando o veículo</span> <b id="percent">0%</b></p>
+<aside id="panel">
+  <nav id="tabs" role="tablist"></nav>
+  <div id="body"></div>
+</aside>
+<script type="module" src="studio.js"></script>
+</body>
+</html>

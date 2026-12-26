@@ -1,0 +1,542 @@
+{
+ "id": "tram",
+ "base": "tram",
+ "name": "Cais 3",
+ "brand": "Igarapé Bondes",
+ "size": {
+  "length_m": 17.5,
+  "width_m": 2.65,
+  "height_m": 3.6,
+  "lowest_m": -0.029,
+  "outside": [
+   "pantograph",
+   "coupler_unit_front",
+   "coupler_unit_rear"
+  ]
+ },
+ "rail": {
+  "gauge_m": 1.435,
+  "pitch_m": 18.0,
+  "floor_m": 0.35,
+  "platform_m": 0.3,
+  "modules": [
+   "module_a",
+   "module_b",
+   "module_c"
+  ],
+  "both_ways": true
+ },
+ "parts": [
+  {
+   "node": "door_l2a",
+   "moves": "slide",
+   "axis": [
+    0.0828,
+    0.0,
+    0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_l2"
+  },
+  {
+   "node": "door_l2b",
+   "moves": "slide",
+   "axis": [
+    0.0828,
+    0.0,
+    -0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_l2"
+  },
+  {
+   "node": "door_r2a",
+   "moves": "slide",
+   "axis": [
+    -0.0828,
+    0.0,
+    0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_r2"
+  },
+  {
+   "node": "door_r2b",
+   "moves": "slide",
+   "axis": [
+    -0.0828,
+    0.0,
+    -0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_r2"
+  },
+  {
+   "node": "pantograph_lower",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 29.09,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "pantograph_upper",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 57.14,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "pantograph_head",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 28.05,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "door_l1a",
+   "moves": "slide",
+   "axis": [
+    0.0828,
+    0.0,
+    0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_l1"
+  },
+  {
+   "node": "door_l1b",
+   "moves": "slide",
+   "axis": [
+    0.0828,
+    0.0,
+    -0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_l1"
+  },
+  {
+   "node": "door_r1a",
+   "moves": "slide",
+   "axis": [
+    -0.0828,
+    0.0,
+    0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_r1"
+  },
+  {
+   "node": "door_r1b",
+   "moves": "slide",
+   "axis": [
+    -0.0828,
+    0.0,
+    -0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_r1"
+  },
+  {
+   "node": "bogie_f",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 0.2
+  },
+  {
+   "node": "wheel_f1",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_f2",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    0.047,
+    0.2046,
+    0.9777
+   ],
+   "open_deg": 80,
+   "seconds": 0.9
+  },
+  {
+   "node": "nose_hatch",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 100,
+   "seconds": 3.0
+  },
+  {
+   "node": "coupler_unit_front",
+   "moves": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_m": 0.64,
+   "seconds": 5.0
+  },
+  {
+   "node": "module_a",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "door_r3b",
+   "moves": "slide",
+   "axis": [
+    -0.0828,
+    0.0,
+    -0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_r3"
+  },
+  {
+   "node": "door_r3a",
+   "moves": "slide",
+   "axis": [
+    -0.0828,
+    0.0,
+    0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_r3"
+  },
+  {
+   "node": "door_l3b",
+   "moves": "slide",
+   "axis": [
+    0.0828,
+    0.0,
+    -0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_l3"
+  },
+  {
+   "node": "door_l3a",
+   "moves": "slide",
+   "axis": [
+    0.0828,
+    0.0,
+    0.9966
+   ],
+   "open_m": 0.6643,
+   "seconds": 2.2,
+   "door": "door_l3"
+  },
+  {
+   "node": "bogie_r",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": -0.2
+  },
+  {
+   "node": "wheel_r2",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r1",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wiper_l_rear",
+   "moves": "hinge",
+   "axis": [
+    -0.047,
+    0.2046,
+    -0.9777
+   ],
+   "open_deg": 80,
+   "seconds": 0.9
+  },
+  {
+   "node": "nose_hatch_rear",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 100,
+   "seconds": 3.0
+  },
+  {
+   "node": "coupler_unit_rear",
+   "moves": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_m": 0.64,
+   "seconds": 5.0
+  },
+  {
+   "node": "module_c",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": -1.0
+  }
+ ],
+ "points": [
+  "enter_door_l2",
+  "enter_door_r2",
+  "seat_01",
+  "seat_02",
+  "seat_03",
+  "seat_04",
+  "seat_05",
+  "seat_06",
+  "seat_07",
+  "seat_08",
+  "stand_01",
+  "stand_02",
+  "enter_door_l1",
+  "enter_door_r1",
+  "seat_09",
+  "seat_10",
+  "seat_11",
+  "seat_12",
+  "seat_13",
+  "seat_14",
+  "seat_15",
+  "seat_16",
+  "stand_03",
+  "stand_04",
+  "seat_driver",
+  "enter_driver",
+  "light_low_l",
+  "light_low_r",
+  "coupler_front",
+  "enter_door_r3",
+  "enter_door_l3",
+  "seat_17",
+  "seat_18",
+  "seat_19",
+  "seat_20",
+  "seat_21",
+  "seat_22",
+  "seat_23",
+  "seat_24",
+  "stand_05",
+  "stand_06",
+  "seat_driver_rear",
+  "enter_driver_rear",
+  "coupler_rear"
+ ],
+ "boarding": {},
+ "cabin_box": {
+  "middle": [
+   0,
+   1.5,
+   0
+  ],
+  "half": [
+   1.25,
+   1.18,
+   8.4
+  ]
+ },
+ "paints": [
+  {
+   "name": "Sail white",
+   "color": [
+    0.76,
+    0.78,
+    0.78
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Silver tide",
+   "color": [
+    0.42,
+    0.44,
+    0.45
+   ],
+   "flake": 0.7
+  },
+  {
+   "name": "Deep harbour",
+   "color": [
+    0.01,
+    0.04,
+    0.085
+   ],
+   "flake": 0.3
+  },
+  {
+   "name": "Mango",
+   "color": [
+    0.66,
+    0.27,
+    0.012
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Coral",
+   "color": [
+    0.52,
+    0.075,
+    0.045
+   ],
+   "flake": 0.1
+  }
+ ],
+ "rims": [],
+ "interiors": [
+  {
+   "name": "Lagoon",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.006,
+    0.13,
+    0.14
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Lime",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.15,
+    0.21,
+    0.02
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.055,
+    0.058,
+    0.064
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ ],
+ "liveries": [
+  {
+   "name": "VLT Cais",
+   "color": [
+    0.004,
+    0.165,
+    0.175
+   ]
+  }
+ ],
+ "licences": [
+  {
+   "what": "metro, train and tram: models, made by the generator in studio/generator (rail_*.py)",
+   "source": "made for this delivery",
+   "licence": "owned by the client",
+   "holder": "the client"
+  }
+ ],
+ "shadow": [
+  7.335,
+  21.703
+ ]
+}

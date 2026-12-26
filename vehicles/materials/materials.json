@@ -1,0 +1,390 @@
+{
+ "units": "linear colours; tile in metres",
+ "about": "Every texture is shared by all vehicles. *_detail: red is colour and green is roughness, both around one half. *_normal: OpenGL.",
+ "vertex": {
+  "COLOR_0": "rgb = colour of the piece, multiplied by the material's; a = ambient occlusion",
+  "TEXCOORD_0": "metres (tiles), or 0 to 1 (pictures)",
+  "TEXCOORD_1": "x = 1 where the ribbon is a seam of thread"
+ },
+ "materials": {
+  "paint": {
+   "roughness": 0.34,
+   "metallic": 0.0,
+   "coat": 1.0,
+   "coat_roughness": 0.03
+  },
+  "paint_roof": {
+   "roughness": 0.34,
+   "metallic": 0.0,
+   "coat": 1.0,
+   "coat_roughness": 0.03
+  },
+  "glass_front": {
+   "tint": [
+    0.86,
+    0.92,
+    0.9
+   ],
+   "through": 0.72,
+   "roughness": 0.02
+  },
+  "glass_side": {
+   "tint": [
+    0.62,
+    0.68,
+    0.66
+   ],
+   "through": 0.42,
+   "roughness": 0.02
+  },
+  "glass_lamp": {
+   "tint": [
+    0.96,
+    0.98,
+    1.0
+   ],
+   "through": 0.9,
+   "roughness": 0.02
+  },
+  "gloss_black": {
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 0.6,
+   "coat_roughness": 0.03
+  },
+  "chrome": {
+   "roughness": 0.07,
+   "metallic": 1
+  },
+  "plastic": {
+   "roughness": 0.62,
+   "metallic": 0,
+   "detail": "plastic_detail.jpg",
+   "tile": 0.16,
+   "normal": "plastic_normal.jpg"
+  },
+  "rubber": {
+   "roughness": 0.78,
+   "metallic": 0,
+   "detail": "rubber_detail.jpg",
+   "tile": 0.2,
+   "normal": "rubber_normal.jpg"
+  },
+  "tyre": {
+   "roughness": 0.88,
+   "metallic": 0,
+   "normal": "tyre_normal.png",
+   "mask": "tyre_mask.png"
+  },
+  "rim": {
+   "roughness": 0.24,
+   "metallic": 1,
+   "coat": 0.5
+  },
+  "brake": {
+   "roughness": 0.32,
+   "metallic": 1
+  },
+  "metal": {
+   "roughness": 0.42,
+   "metallic": 1,
+   "detail": "metal_detail.jpg",
+   "tile": 0.3,
+   "normal": "metal_normal.jpg"
+  },
+  "fabric": {
+   "roughness": 0.92,
+   "metallic": 0,
+   "detail": "fabric_detail.jpg",
+   "tile": 0.18,
+   "color": [
+    0.06,
+    0.062,
+    0.068
+   ],
+   "normal": "fabric_normal.jpg"
+  },
+  "leather": {
+   "roughness": 0.46,
+   "metallic": 0,
+   "detail": "leather_detail.jpg",
+   "tile": 0.28,
+   "color": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ],
+   "normal": "leather_normal.jpg"
+  },
+  "carpet": {
+   "roughness": 0.97,
+   "metallic": 0,
+   "detail": "carpet_detail.jpg",
+   "tile": 0.22,
+   "normal": "carpet_normal.jpg"
+  },
+  "dash": {
+   "roughness": 0.1,
+   "metallic": 0,
+   "picture": "dash.png",
+   "glow": 1.6
+  },
+  "screen": {
+   "roughness": 0.08,
+   "metallic": 0,
+   "picture": "screen.png",
+   "glow": 1.8
+  },
+  "mirror": {
+   "roughness": 0.02,
+   "metallic": 1
+  },
+  "plate": {
+   "roughness": 0.35,
+   "metallic": 0,
+   "picture": "plate.png"
+  },
+  "sign": {
+   "roughness": 0.2,
+   "metallic": 0,
+   "picture": "sign.png",
+   "glow": 2.5
+  },
+  "livery": {
+   "roughness": 0.35,
+   "metallic": 0,
+   "picture": "livery.png"
+  },
+  "lamp_low": {
+   "color": [
+    0.72,
+    0.75,
+    0.78
+   ],
+   "emission": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "power": 40,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_high": {
+   "color": [
+    0.72,
+    0.75,
+    0.78
+   ],
+   "emission": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power": 60,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_drl": {
+   "color": [
+    0.8,
+    0.82,
+    0.84
+   ],
+   "emission": [
+    0.93,
+    0.97,
+    1.0
+   ],
+   "power": 12,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_position": {
+   "color": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "emission": [
+    1.0,
+    0.95,
+    0.88
+   ],
+   "power": 4,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_tail": {
+   "color": [
+    0.3,
+    0.006,
+    0.006
+   ],
+   "emission": [
+    1.0,
+    0.02,
+    0.012
+   ],
+   "power": 5,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_brake": {
+   "color": [
+    0.36,
+    0.008,
+    0.008
+   ],
+   "emission": [
+    1.0,
+    0.025,
+    0.015
+   ],
+   "power": 16,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_turn_l": {
+   "color": [
+    0.75,
+    0.22,
+    0.012
+   ],
+   "emission": [
+    1.0,
+    0.36,
+    0.02
+   ],
+   "power": 14,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_turn_r": {
+   "color": [
+    0.75,
+    0.22,
+    0.012
+   ],
+   "emission": [
+    1.0,
+    0.36,
+    0.02
+   ],
+   "power": 14,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_reverse": {
+   "color": [
+    0.78,
+    0.78,
+    0.78
+   ],
+   "emission": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "power": 10,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_fog": {
+   "color": [
+    0.36,
+    0.008,
+    0.008
+   ],
+   "emission": [
+    1.0,
+    0.022,
+    0.014
+   ],
+   "power": 18,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_plate": {
+   "color": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "emission": [
+    1.0,
+    0.95,
+    0.86
+   ],
+   "power": 3,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_cabin": {
+   "color": [
+    0.75,
+    0.74,
+    0.7
+   ],
+   "emission": [
+    1.0,
+    0.88,
+    0.7
+   ],
+   "power": 6,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  },
+  "lamp_beacon": {
+   "color": [
+    0.03,
+    0.08,
+    0.45
+   ],
+   "emission": [
+    0.05,
+    0.18,
+    1.0
+   ],
+   "power": 40,
+   "roughness": 0.12,
+   "metallic": 0,
+   "coat": 1.0,
+   "coat_roughness": 0.02
+  }
+ },
+ "textures": {
+  "flakes": "flakes_normal.png",
+  "dirt": "dirt.png",
+  "drops": "drops_normal.png"
+ }
+}

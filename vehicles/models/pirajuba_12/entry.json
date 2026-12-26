@@ -1,0 +1,326 @@
+{
+ "id": "pirajuba_12",
+ "base": "motor_boat",
+ "name": "Pirajuba 12",
+ "brand": "Náutica Saíra",
+ "length_m": 12.761,
+ "width_m": 3.892,
+ "height_m": 4.74,
+ "waterline_y": 0,
+ "draught_m": 0.99,
+ "size": {
+  "length_m": 12.761,
+  "width_m": 3.892,
+  "height_m": 2.802,
+  "lowest_m": -0.99,
+  "middle_z_m": -0.074,
+  "outside": [
+   "mast",
+   "radar",
+   "fenders"
+  ]
+ },
+ "levels_m": {
+  "close": 18,
+  "near": 95,
+  "medium": 260,
+  "far": 525,
+  "distant": 1200
+ },
+ "parts": [
+  {
+   "node": "propeller",
+   "moves": "spin",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "rudder",
+   "moves": "steer",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "propeller_2",
+   "moves": "spin",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "ratio": -1.0
+  },
+  {
+   "node": "rudder_2",
+   "moves": "steer",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "door_cabin",
+   "moves": "slide",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_m": 0.62,
+   "seconds": 1.4
+  },
+  {
+   "node": "hatch_deck",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 60,
+   "seconds": 1.5
+  },
+  {
+   "node": "door_transom",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": -95,
+   "seconds": 1.2
+  },
+  {
+   "node": "steering_wheel",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.4191,
+    -0.908
+   ],
+   "ratio": 4.0
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.6425,
+    0.7663
+   ],
+   "open_deg": -62.0,
+   "seconds": 0.8,
+   "only": "close"
+  },
+  {
+   "node": "wiper_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.6425,
+    0.7663
+   ],
+   "open_deg": 62.0,
+   "seconds": 0.8,
+   "only": "close"
+  },
+  {
+   "node": "radar",
+   "moves": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "ratio": 1.0
+  }
+ ],
+ "points": [
+  "enter_door_cabin",
+  "enter_door_transom",
+  "enter_driver",
+  "enter_front",
+  "enter_platform",
+  "grip_l",
+  "grip_r",
+  "light_low_l",
+  "light_low_r",
+  "mooring_aft_l",
+  "mooring_aft_r",
+  "mooring_fore_l",
+  "mooring_fore_r",
+  "mooring_spring_l",
+  "mooring_spring_r",
+  "seat_01",
+  "seat_02",
+  "seat_03",
+  "seat_04",
+  "seat_05",
+  "seat_driver",
+  "seat_front"
+ ],
+ "navigation": {
+  "lamp_position": "all-round lamp over the hard top, stern lamp: steady white; the starboard side lamp has a green lens and glows in the colour of its lens",
+  "lamp_tail": "port side lamp: steady red",
+  "lamp_low": "search lamps on the hard top, cockpit flood lamps",
+  "lamp_cabin": "cabin and hard top lamps",
+  "under way": "TAIL"
+ },
+ "paints": [
+  {
+   "name": "Night blue",
+   "color": [
+    0.01,
+    0.026,
+    0.07
+   ],
+   "flake": 0.15
+  },
+  {
+   "name": "Shell white",
+   "color": [
+    0.7,
+    0.71,
+    0.7
+   ],
+   "flake": 0.0
+  },
+  {
+   "name": "Coral red",
+   "color": [
+    0.38,
+    0.022,
+    0.018
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Sea green",
+   "color": [
+    0.03,
+    0.16,
+    0.15
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Graphite",
+   "color": [
+    0.05,
+    0.054,
+    0.06
+   ],
+   "flake": 0.3
+  },
+  {
+   "name": "Sand",
+   "color": [
+    0.46,
+    0.39,
+    0.28
+   ],
+   "flake": 0.1
+  }
+ ],
+ "rims": [],
+ "interiors": [
+  {
+   "name": "Ivory",
+   "leather": [
+    0.56,
+    0.53,
+    0.46
+   ],
+   "fabric": [
+    0.06,
+    0.12,
+    0.2
+   ],
+   "thread": [
+    0.3,
+    0.28,
+    0.24
+   ]
+  },
+  {
+   "name": "Ice",
+   "leather": [
+    0.6,
+    0.61,
+    0.6
+   ],
+   "fabric": [
+    0.05,
+    0.07,
+    0.1
+   ],
+   "thread": [
+    0.1,
+    0.16,
+    0.24
+   ]
+  },
+  {
+   "name": "Tobacco",
+   "leather": [
+    0.23,
+    0.115,
+    0.055
+   ],
+   "fabric": [
+    0.4,
+    0.36,
+    0.28
+   ],
+   "thread": [
+    0.5,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "name": "Storm",
+   "leather": [
+    0.085,
+    0.09,
+    0.1
+   ],
+   "fabric": [
+    0.35,
+    0.35,
+    0.33
+   ],
+   "thread": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  }
+ ],
+ "liveries": [],
+ "licences": [
+  {
+   "what": "vessel models (container ship, ferry, motor boat)",
+   "source": "made for this delivery by studio/generator/vessel*.py and vessels/",
+   "licence": "owned by the client",
+   "holder": "the client"
+  },
+  {
+   "what": "names on the hulls: outlines of the letters of Inter",
+   "source": "https://github.com/rsms/inter",
+   "licence": "SIL OFL 1.1 (use in models is free)",
+   "holder": "The Inter Project Authors"
+  }
+ ]
+}

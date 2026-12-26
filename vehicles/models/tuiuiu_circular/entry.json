@@ -1,0 +1,417 @@
+{
+ "id": "tuiuiu_circular",
+ "base": "bus",
+ "name": "Circular",
+ "brand": "Tuiuiú",
+ "parts": [
+  {
+   "node": "door_bus_1",
+   "moves": "group",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "leaves": [
+    "door_bus_1_f",
+    "door_bus_1_r"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "node": "door_bus_1_f",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 86,
+   "seconds": 1.8
+  },
+  {
+   "node": "door_bus_1_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 86,
+   "seconds": 1.8
+  },
+  {
+   "node": "door_bus_2",
+   "moves": "group",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "leaves": [
+    "door_bus_2_f",
+    "door_bus_2_r"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "node": "door_bus_2_f",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 86,
+   "seconds": 1.8
+  },
+  {
+   "node": "door_bus_2_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 86,
+   "seconds": 1.8
+  },
+  {
+   "node": "engine_lid",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 66,
+   "seconds": 1.6
+  },
+  {
+   "node": "steering_wheel",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.8415,
+    -0.5403
+   ],
+   "ratio": 16.0
+  },
+  {
+   "node": "wheel_fl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_fr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_rl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_rr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    0.0304,
+    0.0624,
+    0.9976
+   ],
+   "open_deg": 74,
+   "seconds": 1.0
+  },
+  {
+   "node": "wiper_r",
+   "moves": "hinge",
+   "axis": [
+    -0.2916,
+    0.0584,
+    0.9548
+   ],
+   "open_deg": 74,
+   "seconds": 1.0
+  },
+  {
+   "node": "needle_speed",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.5174,
+    0.8557
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 200,
+   "only": "close"
+  },
+  {
+   "node": "needle_rpm",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.5174,
+    0.8557
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 8000,
+   "only": "close"
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.0,
+   "door_closes_at": 4.9,
+   "length": 6.4,
+   "faces_deg": 90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_m": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.6,
+   "door_closes_at": 5.0,
+   "length": 6.2,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "enter_driver_f": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.0,
+   "door_closes_at": 4.9,
+   "length": 6.4,
+   "faces_deg": 90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_f": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.6,
+   "door_closes_at": 5.0,
+   "length": 6.2,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  }
+ },
+ "cabin_box": {
+  "middle": [
+   0,
+   1.62,
+   0.0
+  ],
+  "half": [
+   1.21,
+   1.26,
+   6.05
+  ]
+ },
+ "paints": [
+  {
+   "name": "Canary yellow",
+   "color": [
+    0.72,
+    0.38,
+    0.015
+   ],
+   "flake": 0.0
+  },
+  {
+   "name": "Reef white",
+   "color": [
+    0.76,
+    0.77,
+    0.76
+   ],
+   "flake": 0.0
+  },
+  {
+   "name": "River blue",
+   "color": [
+    0.012,
+    0.085,
+    0.3
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Forest green",
+   "color": [
+    0.015,
+    0.13,
+    0.055
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Pitanga red",
+   "color": [
+    0.42,
+    0.014,
+    0.012
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Silver sand",
+   "color": [
+    0.42,
+    0.43,
+    0.44
+   ],
+   "flake": 0.6
+  },
+  {
+   "name": "Ipê orange",
+   "color": [
+    0.68,
+    0.17,
+    0.012
+   ],
+   "flake": 0.0
+  },
+  {
+   "name": "Lilac",
+   "color": [
+    0.22,
+    0.1,
+    0.38
+   ],
+   "flake": 0.1
+  }
+ ],
+ "rims": [
+  {
+   "name": "Steel, silver",
+   "style": "steel",
+   "color": [
+    0.55,
+    0.56,
+    0.58
+   ]
+  },
+  {
+   "name": "Steel, white",
+   "style": "steel",
+   "color": [
+    0.72,
+    0.72,
+    0.71
+   ]
+  },
+  {
+   "name": "Steel, black",
+   "style": "steel",
+   "color": [
+    0.04,
+    0.04,
+    0.042
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Blue",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.03,
+    0.075,
+    0.2
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  },
+  {
+   "name": "Green",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.025,
+    0.13,
+    0.075
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.06,
+    0.062,
+    0.068
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  },
+  {
+   "name": "Wine",
+   "leather": [
+    0.03,
+    0.022,
+    0.022
+   ],
+   "fabric": [
+    0.17,
+    0.025,
+    0.03
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  }
+ ],
+ "liveries": [],
+ "shadow": [
+  6.96,
+  15.985
+ ]
+}

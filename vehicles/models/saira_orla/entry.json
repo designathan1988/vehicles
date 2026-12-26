@@ -1,0 +1,224 @@
+{
+ "id": "saira_orla",
+ "base": "bicycle",
+ "name": "Orla",
+ "brand": "Saíra",
+ "parts": [
+  {
+   "node": "handlebar",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.9426,
+    -0.3338
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "wheel_f",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "crank",
+   "moves": "crank",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 0.4286
+  },
+  {
+   "node": "pedal_l",
+   "moves": "crank",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": -0.4286
+  },
+  {
+   "node": "pedal_r",
+   "moves": "crank",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": -0.4286
+  },
+  {
+   "node": "stand",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.12
+   ],
+   "open_deg": -82,
+   "seconds": 0.5
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "length": 4.4,
+   "faces_deg": -90,
+   "seated": "bikePedal",
+   "leg_over_at": 2.16,
+   "stand_folds_at": 3.1
+  },
+  "exit_driver_m": {
+   "length": 4.6,
+   "faces_deg": -90,
+   "seated": "bikePedal",
+   "leg_over_at": 1.96,
+   "stand_drops_at": 1.1
+  },
+  "enter_driver_f": {
+   "length": 4.4,
+   "faces_deg": -90,
+   "seated": "bikePedal",
+   "leg_over_at": 2.16,
+   "stand_folds_at": 3.1
+  },
+  "exit_driver_f": {
+   "length": 4.6,
+   "faces_deg": -90,
+   "seated": "bikePedal",
+   "leg_over_at": 1.96,
+   "stand_drops_at": 1.1
+  }
+ },
+ "paints": [
+  {
+   "name": "Tide green",
+   "color": [
+    0.03,
+    0.15,
+    0.125
+   ],
+   "flake": 0.25
+  },
+  {
+   "name": "Sand",
+   "color": [
+    0.56,
+    0.47,
+    0.34
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Coral",
+   "color": [
+    0.56,
+    0.095,
+    0.045
+   ],
+   "flake": 0.1
+  },
+  {
+   "name": "Night black",
+   "color": [
+    0.012,
+    0.013,
+    0.015
+   ],
+   "flake": 0.3
+  },
+  {
+   "name": "Reef white",
+   "color": [
+    0.72,
+    0.725,
+    0.71
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Lagoon blue",
+   "color": [
+    0.012,
+    0.085,
+    0.23
+   ],
+   "flake": 0.35
+  }
+ ],
+ "rims": [
+  {
+   "name": "Black",
+   "style": "double wall",
+   "color": [
+    0.02,
+    0.02,
+    0.021
+   ]
+  },
+  {
+   "name": "Silver",
+   "style": "double wall",
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Black",
+   "leather": [
+    0.022,
+    0.021,
+    0.021
+   ],
+   "fabric": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Honey",
+   "leather": [
+    0.23,
+    0.095,
+    0.032
+   ],
+   "fabric": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.5,
+    0.36,
+    0.2
+   ]
+  }
+ ],
+ "liveries": []
+}

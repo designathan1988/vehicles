@@ -1,0 +1,461 @@
+{
+ "id": "jacana_sanhaco",
+ "base": "light_plane",
+ "name": "Sanhaço",
+ "brand": "Jaçanã",
+ "size": {
+  "length_m": 8.2,
+  "width_m": 10.92,
+  "height_m": 2.96,
+  "tolerance_m": 0.03
+ },
+ "seat_clips": {
+  "seat_driver": "cabDrive",
+  "seat_front": "cabRide",
+  "seat_rear_l": "cabRide",
+  "seat_rear_r": "cabRide"
+ },
+ "lamps": [
+  "lamp_low",
+  "lamp_high",
+  "lamp_drl",
+  "lamp_tail",
+  "lamp_beacon",
+  "lamp_cabin"
+ ],
+ "cabin_box": {
+  "middle": [
+   0,
+   1.52,
+   0.2
+  ],
+  "half": [
+   0.64,
+   0.78,
+   1.85
+  ]
+ },
+ "paints": [
+  {
+   "name": "White",
+   "color": [
+    0.74,
+    0.75,
+    0.75
+   ],
+   "flake": 0.03
+  },
+  {
+   "name": "Cream",
+   "color": [
+    0.7,
+    0.64,
+    0.5
+   ],
+   "flake": 0.03
+  },
+  {
+   "name": "Silver",
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "flake": 0.8
+  },
+  {
+   "name": "Signal yellow",
+   "color": [
+    0.72,
+    0.4,
+    0.02
+   ],
+   "flake": 0.05
+  }
+ ],
+ "rims": [
+  {
+   "name": "Grey",
+   "style": "aircraft",
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ]
+  }
+ ],
+ "liveries": [],
+ "interiors": [
+  {
+   "name": "Sand",
+   "leather": [
+    0.3,
+    0.23,
+    0.16
+   ],
+   "fabric": [
+    0.2,
+    0.17,
+    0.13
+   ],
+   "thread": [
+    0.55,
+    0.48,
+    0.38
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.055,
+    0.057,
+    0.063
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  },
+  {
+   "name": "Navy",
+   "leather": [
+    0.022,
+    0.034,
+    0.06
+   ],
+   "fabric": [
+    0.12,
+    0.13,
+    0.15
+   ],
+   "thread": [
+    0.45,
+    0.45,
+    0.44
+   ]
+  }
+ ],
+ "licences": [
+  {
+   "what": "aircraft models: hulls, wings, engines, cabins and instruments",
+   "source": "made for this delivery by the generator in studio/generator/aircraft",
+   "licence": "owned by the client",
+   "holder": "the client"
+  }
+ ],
+ "parts": [
+  {
+   "node": "door_l1",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 72,
+   "seconds": 1.0
+  },
+  {
+   "node": "door_l2",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 72,
+   "seconds": 1.0
+  },
+  {
+   "node": "door_r1",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 72,
+   "seconds": 1.0
+  },
+  {
+   "node": "door_r2",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 72,
+   "seconds": 1.0
+  },
+  {
+   "node": "cargo_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 95,
+   "seconds": 0.9
+  },
+  {
+   "node": "oil_door",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 80,
+   "seconds": 0.6
+  },
+  {
+   "node": "gear_door_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 86,
+   "seconds": 1.2,
+   "apart": true
+  },
+  {
+   "node": "gear_door_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 86,
+   "seconds": 1.2,
+   "apart": true
+  },
+  {
+   "node": "flap_l",
+   "moves": "hinge",
+   "axis": [
+    0.9981,
+    0.052,
+    0.0333
+   ],
+   "open_deg": 35,
+   "seconds": 3.0
+  },
+  {
+   "node": "flap_r",
+   "moves": "hinge",
+   "axis": [
+    0.9981,
+    -0.052,
+    -0.0333
+   ],
+   "open_deg": 35,
+   "seconds": 3.0
+  },
+  {
+   "node": "aileron_l",
+   "moves": "hinge",
+   "axis": [
+    0.9987,
+    0.0388,
+    0.0334
+   ],
+   "open_deg": 22,
+   "seconds": 0.4
+  },
+  {
+   "node": "aileron_r",
+   "moves": "hinge",
+   "axis": [
+    0.9987,
+    -0.0388,
+    -0.0334
+   ],
+   "open_deg": 22,
+   "seconds": 0.4
+  },
+  {
+   "node": "elevator_l",
+   "moves": "hinge",
+   "axis": [
+    0.9995,
+    0.0007,
+    -0.0325
+   ],
+   "open_deg": 24,
+   "seconds": 0.4
+  },
+  {
+   "node": "elevator_r",
+   "moves": "hinge",
+   "axis": [
+    0.9995,
+    -0.0007,
+    0.0325
+   ],
+   "open_deg": 24,
+   "seconds": 0.4
+  },
+  {
+   "node": "rudder",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.9101,
+    -0.4144
+   ],
+   "open_deg": 25,
+   "seconds": 0.4
+  },
+  {
+   "node": "propeller",
+   "moves": "spin",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "gear_nose",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 78.56,
+   "seconds": 6.0,
+   "apart": true
+  },
+  {
+   "node": "wheel_nose",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "gear_door_nose_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 88,
+   "seconds": 1.5,
+   "apart": true
+  },
+  {
+   "node": "gear_door_nose_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 88,
+   "seconds": 1.5,
+   "apart": true
+  },
+  {
+   "node": "gear_l",
+   "moves": "hinge",
+   "axis": [
+    0.3788,
+    0.8175,
+    0.4338
+   ],
+   "open_deg": 104.9,
+   "seconds": 6.0,
+   "apart": true
+  },
+  {
+   "node": "gear_r",
+   "moves": "hinge",
+   "axis": [
+    0.3788,
+    -0.8175,
+    -0.4338
+   ],
+   "open_deg": 104.9,
+   "seconds": 6.0,
+   "apart": true
+  },
+  {
+   "node": "wheel_l",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "yoke_l",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.2079,
+    -0.9781
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "yoke_r",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.2079,
+    -0.9781
+   ],
+   "ratio": 1.0
+  }
+ ],
+ "points": [
+  "light_low_l",
+  "light_low_r",
+  "exhaust_1",
+  "seat_driver",
+  "grip_r",
+  "grip_l",
+  "seat_front",
+  "seat_rear_l",
+  "seat_rear_r",
+  "enter_door_l1",
+  "enter_door_l2",
+  "enter_door_r1",
+  "enter_door_r2",
+  "cargo"
+ ],
+ "shadow": [
+  14.464,
+  11.39
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "id": "tiba_carreto",
+ "base": "van",
+ "name": "Carreto",
+ "brand": "Tiba",
+ "parts": [
+  {
+   "node": "door_fl",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 66,
+   "seconds": 0.9
+  },
+  {
+   "node": "door_fr",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 66,
+   "seconds": 0.9
+  },
+  {
+   "node": "glass_fl",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 4.95,
+   "seconds": 3.0
+  },
+  {
+   "node": "glass_fr",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 4.95,
+   "seconds": 3.0
+  },
+  {
+   "node": "hood",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 66,
+   "seconds": 1.4
+  },
+  {
+   "node": "steering_wheel",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.6594,
+    -0.7518
+   ],
+   "ratio": 14.0
+  },
+  {
+   "node": "wheel_fl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_fr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_rl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_rr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "carrier_fl",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "carrier_fr",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    -0.2276,
+    -0.8232,
+    -0.5201
+   ],
+   "open_deg": 84.0,
+   "seconds": 0.7
+  },
+  {
+   "node": "wiper_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.8823,
+    -0.4708
+   ],
+   "open_deg": 84.0,
+   "seconds": 0.7
+  },
+  {
+   "node": "needle_speed",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.309,
+    0.9511
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 200
+  },
+  {
+   "node": "needle_rpm",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.309,
+    0.9511
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 8000
+  },
+  {
+   "node": "door_slide_r",
+   "moves": "slide",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_m": 1.2,
+   "first": [
+    -0.08,
+    0,
+    0
+   ],
+   "seconds": 1.5
+  },
+  {
+   "node": "cargo_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 90,
+   "seconds": 1.4
+  },
+  {
+   "node": "cargo_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 90,
+   "seconds": 1.4
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "door": "door_fl",
+   "door_opens_at": 0.7,
+   "door_closes_at": 3.25,
+   "length": 5.2,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_m": {
+   "door": "door_fl",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.1,
+   "length": 5.6,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "enter_driver_f": {
+   "door": "door_fl",
+   "door_opens_at": 0.7,
+   "door_closes_at": 3.25,
+   "length": 5.2,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_f": {
+   "door": "door_fl",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.1,
+   "length": 5.6,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "enter_front_m": {
+   "door": "door_fr",
+   "door_opens_at": 0.7,
+   "door_closes_at": 3.25,
+   "length": 5.2,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "exit_front_m": {
+   "door": "door_fr",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.1,
+   "length": 5.6,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "enter_front_f": {
+   "door": "door_fr",
+   "door_opens_at": 0.7,
+   "door_closes_at": 3.25,
+   "length": 5.2,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "exit_front_f": {
+   "door": "door_fr",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.1,
+   "length": 5.6,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "enter_front_c": {
+   "door": "door_fr",
+   "door_opens_at": 0.7,
+   "door_closes_at": 3.25,
+   "length": 5.2,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "exit_front_c": {
+   "door": "door_fr",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.1,
+   "length": 5.6,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  }
+ },
+ "cabin_box": {
+  "middle": [
+   0,
+   1.36,
+   0.98
+  ],
+  "half": [
+   0.93,
+   0.84,
+   0.62
+  ]
+ },
+ "paints": [
+  {
+   "name": "Salt white",
+   "color": [
+    0.76,
+    0.77,
+    0.76
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Silver sand",
+   "color": [
+    0.42,
+    0.43,
+    0.44
+   ],
+   "flake": 0.85
+  },
+  {
+   "name": "Basalt grey",
+   "color": [
+    0.075,
+    0.08,
+    0.088
+   ],
+   "flake": 0.65
+  },
+  {
+   "name": "Lagoon blue",
+   "color": [
+    0.01,
+    0.07,
+    0.22
+   ],
+   "flake": 0.6
+  },
+  {
+   "name": "Pitanga red",
+   "color": [
+    0.3,
+    0.012,
+    0.012
+   ],
+   "flake": 0.4
+  },
+  {
+   "name": "Night black",
+   "color": [
+    0.01,
+    0.011,
+    0.013
+   ],
+   "flake": 0.35
+  },
+  {
+   "name": "Courier yellow",
+   "color": [
+    0.64,
+    0.36,
+    0.012
+   ],
+   "flake": 0.05
+  }
+ ],
+ "rims": [
+  {
+   "name": "Steel, silver",
+   "style": "steel",
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ]
+  },
+  {
+   "name": "Steel, black",
+   "style": "steel",
+   "color": [
+    0.03,
+    0.03,
+    0.032
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Graphite",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.06,
+    0.062,
+    0.068
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  },
+  {
+   "name": "Navy",
+   "leather": [
+    0.022,
+    0.024,
+    0.032
+   ],
+   "fabric": [
+    0.03,
+    0.048,
+    0.085
+   ],
+   "thread": [
+    0.3,
+    0.34,
+    0.42
+   ]
+  }
+ ],
+ "liveries": []
+}

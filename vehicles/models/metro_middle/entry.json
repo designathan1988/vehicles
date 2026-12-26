@@ -1,0 +1,502 @@
+{
+ "id": "metro_middle",
+ "base": "metro",
+ "name": "Tietê 400",
+ "brand": "Itaúna Trilhos",
+ "size": {
+  "length_m": 17.5,
+  "width_m": 2.9,
+  "height_m": 4.15,
+  "lowest_m": -0.029,
+  "outside": [
+   "gangway_front",
+   "coupler_unit_front",
+   "gangway_rear",
+   "coupler_unit_rear",
+   "pantograph"
+  ]
+ },
+ "rail": {
+  "gauge_m": 1.435,
+  "pitch_m": 18.0,
+  "floor_m": 1.1,
+  "platform_m": 1.1
+ },
+ "parts": [
+  {
+   "node": "door_l1a",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l1"
+  },
+  {
+   "node": "door_l1b",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l1"
+  },
+  {
+   "node": "door_r1a",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r1"
+  },
+  {
+   "node": "door_r1b",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r1"
+  },
+  {
+   "node": "door_l2a",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l2"
+  },
+  {
+   "node": "door_l2b",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l2"
+  },
+  {
+   "node": "door_r2a",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r2"
+  },
+  {
+   "node": "door_r2b",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r2"
+  },
+  {
+   "node": "door_l3a",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l3"
+  },
+  {
+   "node": "door_l3b",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l3"
+  },
+  {
+   "node": "door_r3a",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r3"
+  },
+  {
+   "node": "door_r3b",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r3"
+  },
+  {
+   "node": "door_l4a",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l4"
+  },
+  {
+   "node": "door_l4b",
+   "moves": "slide",
+   "axis": [
+    0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_l4"
+  },
+  {
+   "node": "door_r4a",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r4"
+  },
+  {
+   "node": "door_r4b",
+   "moves": "slide",
+   "axis": [
+    -0.0903,
+    0.0,
+    -0.9959
+   ],
+   "open_m": 0.6647,
+   "seconds": 2.2,
+   "door": "door_r4"
+  },
+  {
+   "node": "bogie_f",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "wheel_f1",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_f2",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "bogie_r",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": -1.0
+  },
+  {
+   "node": "wheel_r1",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r2",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "pantograph_lower",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 27.24,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "pantograph_upper",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 53.16,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "pantograph_head",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 25.91,
+   "seconds": 4.0,
+   "group": "pantograph"
+  }
+ ],
+ "points": [
+  "enter_door_l1",
+  "enter_door_r1",
+  "enter_door_l2",
+  "enter_door_r2",
+  "enter_door_l3",
+  "enter_door_r3",
+  "enter_door_l4",
+  "enter_door_r4",
+  "seat_01",
+  "seat_02",
+  "seat_03",
+  "seat_04",
+  "seat_05",
+  "seat_06",
+  "seat_07",
+  "seat_08",
+  "seat_09",
+  "seat_10",
+  "seat_11",
+  "seat_12",
+  "seat_13",
+  "seat_14",
+  "seat_15",
+  "seat_16",
+  "seat_17",
+  "seat_18",
+  "seat_19",
+  "seat_20",
+  "seat_21",
+  "seat_22",
+  "seat_23",
+  "seat_24",
+  "seat_25",
+  "seat_26",
+  "seat_27",
+  "seat_28",
+  "seat_29",
+  "seat_30",
+  "stand_01",
+  "stand_02",
+  "stand_03",
+  "stand_04",
+  "stand_05",
+  "stand_06",
+  "coupler_front",
+  "coupler_rear"
+ ],
+ "boarding": {},
+ "cabin_box": {
+  "middle": [
+   0,
+   2.2,
+   0
+  ],
+  "half": [
+   1.37,
+   1.15,
+   8.7
+  ]
+ },
+ "paints": [
+  {
+   "name": "Brushed silver",
+   "color": [
+    0.4,
+    0.41,
+    0.42
+   ],
+   "flake": 0.7
+  },
+  {
+   "name": "Reef white",
+   "color": [
+    0.74,
+    0.75,
+    0.74
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Basalt grey",
+   "color": [
+    0.085,
+    0.09,
+    0.098
+   ],
+   "flake": 0.5
+  },
+  {
+   "name": "Lagoon blue",
+   "color": [
+    0.012,
+    0.075,
+    0.22
+   ],
+   "flake": 0.4
+  },
+  {
+   "name": "Ipê yellow",
+   "color": [
+    0.62,
+    0.36,
+    0.02
+   ],
+   "flake": 0.1
+  }
+ ],
+ "rims": [],
+ "interiors": [
+  {
+   "name": "Azul Maré",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.02,
+    0.085,
+    0.2
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Terracotta",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.26,
+    0.06,
+    0.028
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.055,
+    0.058,
+    0.064
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ ],
+ "liveries": [
+  {
+   "name": "Metrô Maré, linha 1",
+   "color": [
+    0.42,
+    0.01,
+    0.014
+   ]
+  }
+ ],
+ "licences": [
+  {
+   "what": "metro, train and tram: models, made by the generator in studio/generator (rail_*.py)",
+   "source": "made for this delivery",
+   "licence": "owned by the client",
+   "holder": "the client"
+  }
+ ],
+ "shadow": [
+  8.267,
+  22.891
+ ]
+}

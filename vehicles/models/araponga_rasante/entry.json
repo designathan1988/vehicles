@@ -1,0 +1,212 @@
+{
+ "id": "araponga_rasante",
+ "base": "moto",
+ "name": "Rasante 700",
+ "brand": "Araponga",
+ "parts": [
+  {
+   "node": "handlebar",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.9141,
+    -0.4054
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "wheel_f",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "stand",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.2
+   ],
+   "open_deg": -78,
+   "seconds": 0.5
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "length": 4.4,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 2.16,
+   "stand_folds_at": 3.1
+  },
+  "exit_driver_m": {
+   "length": 4.6,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 1.96,
+   "stand_drops_at": 1.1
+  },
+  "enter_driver_f": {
+   "length": 4.4,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 2.16,
+   "stand_folds_at": 3.1
+  },
+  "exit_driver_f": {
+   "length": 4.6,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 1.96,
+   "stand_drops_at": 1.1
+  }
+ },
+ "paints": [
+  {
+   "name": "Mata green",
+   "color": [
+    0.008,
+    0.078,
+    0.066
+   ],
+   "flake": 0.45
+  },
+  {
+   "name": "Deep lagoon",
+   "color": [
+    0.006,
+    0.06,
+    0.15
+   ],
+   "flake": 0.55
+  },
+  {
+   "name": "Chalk",
+   "color": [
+    0.56,
+    0.565,
+    0.55
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Basalt",
+   "color": [
+    0.05,
+    0.054,
+    0.06
+   ],
+   "flake": 0.6
+  },
+  {
+   "name": "Wet sand",
+   "color": [
+    0.33,
+    0.245,
+    0.15
+   ],
+   "flake": 0.3
+  },
+  {
+   "name": "Ember red",
+   "color": [
+    0.26,
+    0.008,
+    0.012
+   ],
+   "flake": 0.45
+  }
+ ],
+ "rims": [
+  {
+   "name": "Black",
+   "style": "ten",
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ]
+  },
+  {
+   "name": "Bronze",
+   "style": "ten",
+   "color": [
+    0.26,
+    0.15,
+    0.06
+   ]
+  },
+  {
+   "name": "Graphite",
+   "style": "ten",
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Black",
+   "leather": [
+    0.022,
+    0.021,
+    0.021
+   ],
+   "fabric": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.05,
+    0.05,
+    0.05
+   ]
+  },
+  {
+   "name": "Tobacco",
+   "leather": [
+    0.12,
+    0.05,
+    0.022
+   ],
+   "fabric": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.4,
+    0.3,
+    0.18
+   ]
+  }
+ ],
+ "liveries": [],
+ "licences": [
+  {
+   "what": "araponga_rasante: engine, frame, swing arm, fork, brakes, rims and hand controls, reworked from the model 'Three Cylinder Naked Street Bike'",
+   "source": "https://sketchfab.com/3d-models/0897a975845647919728095d117a6255",
+   "licence": "CC-BY-4.0",
+   "holder": "Jamie Hamel-Smith",
+   "changed": "only the mechanical parts are kept; scaled, warped to other wheel places, thinned, given other materials; tank, wings, seat, tail, lamps, mudguards, exhaust, pegs, tyres, chain and mirrors are new"
+  }
+ ]
+}

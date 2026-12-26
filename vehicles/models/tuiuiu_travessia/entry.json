@@ -1,0 +1,523 @@
+{
+ "id": "tuiuiu_travessia",
+ "base": "coach",
+ "name": "Travessia",
+ "brand": "Tuiuiú",
+ "parts": [
+  {
+   "node": "luggage_l1",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 80,
+   "seconds": 1.4
+  },
+  {
+   "node": "luggage_l2",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 80,
+   "seconds": 1.4
+  },
+  {
+   "node": "luggage_l3",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 80,
+   "seconds": 1.4
+  },
+  {
+   "node": "luggage_r1",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 80,
+   "seconds": 1.4
+  },
+  {
+   "node": "luggage_r2",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 80,
+   "seconds": 1.4
+  },
+  {
+   "node": "luggage_r3",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 80,
+   "seconds": 1.4
+  },
+  {
+   "node": "door_bus_1",
+   "moves": "group",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "leaves": [
+    "door_bus_1_a"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "node": "door_bus_1_a",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 84,
+   "seconds": 1.8
+  },
+  {
+   "node": "engine_lid",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 70,
+   "seconds": 1.6
+  },
+  {
+   "node": "steering_wheel",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.8415,
+    -0.5403
+   ],
+   "ratio": 16.0
+  },
+  {
+   "node": "wheel_fl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_fr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_ml",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_mr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_rl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_rr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    0.0257,
+    0.0753,
+    0.9968
+   ],
+   "open_deg": 76,
+   "seconds": 1.0
+  },
+  {
+   "node": "wiper_r",
+   "moves": "hinge",
+   "axis": [
+    -0.4057,
+    0.0465,
+    0.9128
+   ],
+   "open_deg": 76,
+   "seconds": 1.0
+  },
+  {
+   "node": "needle_speed",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.5174,
+    0.8557
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 200,
+   "only": "close"
+  },
+  {
+   "node": "needle_rpm",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.5174,
+    0.8557
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 8000,
+   "only": "close"
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.0,
+   "door_closes_at": 5.9,
+   "length": 7.4,
+   "faces_deg": 90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_m": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.6,
+   "door_closes_at": 6.0,
+   "length": 7.2,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "enter_driver_f": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.0,
+   "door_closes_at": 5.9,
+   "length": 7.4,
+   "faces_deg": 90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_f": {
+   "door": "door_bus_1",
+   "door_opens_at": 0.6,
+   "door_closes_at": 6.0,
+   "length": 7.2,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  }
+ },
+ "cabin_box": {
+  "middle": [
+   0,
+   2.05,
+   0
+  ],
+  "half": [
+   1.23,
+   1.4,
+   6.4
+  ]
+ },
+ "paints": [
+  {
+   "name": "Reef white",
+   "color": [
+    0.76,
+    0.77,
+    0.76
+   ],
+   "flake": 0.0
+  },
+  {
+   "name": "Silver sand",
+   "color": [
+    0.42,
+    0.43,
+    0.44
+   ],
+   "flake": 0.6
+  },
+  {
+   "name": "Pitanga red",
+   "color": [
+    0.42,
+    0.014,
+    0.012
+   ],
+   "flake": 0.2
+  },
+  {
+   "name": "River blue",
+   "color": [
+    0.012,
+    0.085,
+    0.3
+   ],
+   "flake": 0.3
+  },
+  {
+   "name": "Night black",
+   "color": [
+    0.012,
+    0.013,
+    0.016
+   ],
+   "flake": 0.4
+  },
+  {
+   "name": "Ipê orange",
+   "color": [
+    0.68,
+    0.17,
+    0.012
+   ],
+   "flake": 0.0
+  },
+  {
+   "name": "Mata green",
+   "color": [
+    0.012,
+    0.1,
+    0.045
+   ],
+   "flake": 0.3
+  }
+ ],
+ "rims": [
+  {
+   "name": "Forged, bright",
+   "style": "steel",
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ]
+  },
+  {
+   "name": "Steel, silver",
+   "style": "steel",
+   "color": [
+    0.5,
+    0.51,
+    0.53
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Wine",
+   "leather": [
+    0.045,
+    0.04,
+    0.04
+   ],
+   "fabric": [
+    0.16,
+    0.028,
+    0.032
+   ],
+   "thread": [
+    0.45,
+    0.3,
+    0.2
+   ]
+  },
+  {
+   "name": "Blue",
+   "leather": [
+    0.03,
+    0.032,
+    0.038
+   ],
+   "fabric": [
+    0.028,
+    0.06,
+    0.16
+   ],
+   "thread": [
+    0.3,
+    0.36,
+    0.45
+   ]
+  },
+  {
+   "name": "Sand",
+   "leather": [
+    0.2,
+    0.15,
+    0.1
+   ],
+   "fabric": [
+    0.24,
+    0.2,
+    0.15
+   ],
+   "thread": [
+    0.45,
+    0.38,
+    0.3
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.06,
+    0.062,
+    0.068
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  }
+ ],
+ "liveries": [],
+ "size": {
+  "length_m": 13.2,
+  "width_m": 2.6,
+  "height_m": 3.63,
+  "outside": [
+   "roof_unit",
+   "mirror_l",
+   "mirror_r"
+  ]
+ },
+ "points": [
+  "enter_driver",
+  "exhaust_1",
+  "grip_l",
+  "grip_r",
+  "light_low_l",
+  "light_low_r",
+  "plate_front",
+  "plate_rear",
+  "seat_01",
+  "seat_02",
+  "seat_03",
+  "seat_04",
+  "seat_05",
+  "seat_06",
+  "seat_07",
+  "seat_08",
+  "seat_09",
+  "seat_10",
+  "seat_11",
+  "seat_12",
+  "seat_13",
+  "seat_14",
+  "seat_15",
+  "seat_16",
+  "seat_17",
+  "seat_18",
+  "seat_19",
+  "seat_20",
+  "seat_21",
+  "seat_22",
+  "seat_23",
+  "seat_24",
+  "seat_25",
+  "seat_26",
+  "seat_27",
+  "seat_28",
+  "seat_29",
+  "seat_30",
+  "seat_31",
+  "seat_32",
+  "seat_33",
+  "seat_34",
+  "seat_35",
+  "seat_36",
+  "seat_37",
+  "seat_38",
+  "seat_39",
+  "seat_40",
+  "seat_41",
+  "seat_42",
+  "seat_43",
+  "seat_44",
+  "seat_driver",
+  "stand_01",
+  "stand_02",
+  "stand_03",
+  "stand_04",
+  "stand_05",
+  "stand_06"
+ ],
+ "triangles_most": {
+  "close": 160000,
+  "near": 20000,
+  "medium": 3000,
+  "far": 600,
+  "distant": 200
+ },
+ "licences": [
+  {
+   "what": "vehicle model tuiuiu_travessia and its movements",
+   "source": "made for this delivery by the generator in studio/generator (bus.py)",
+   "licence": "owned by the client",
+   "holder": "the client"
+  }
+ ],
+ "shadow": [
+  7.676,
+  17.288
+ ]
+}

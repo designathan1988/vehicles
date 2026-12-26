@@ -1,0 +1,412 @@
+{
+ "id": "tambure_porto",
+ "base": "truck",
+ "name": "Porto 11",
+ "brand": "Tamburé",
+ "parts": [
+  {
+   "node": "door_fl",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 66,
+   "seconds": 0.9
+  },
+  {
+   "node": "door_fr",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 66,
+   "seconds": 0.9
+  },
+  {
+   "node": "steering_wheel",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.8415,
+    -0.5403
+   ],
+   "ratio": 14.0
+  },
+  {
+   "node": "wheel_fl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_fr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": true
+  },
+  {
+   "node": "wheel_rl",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_rr",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    -0.1381,
+    -0.3208,
+    -0.937
+   ],
+   "open_deg": 92.0,
+   "seconds": 0.7
+  },
+  {
+   "node": "wiper_r",
+   "moves": "hinge",
+   "axis": [
+    0.0089,
+    -0.2907,
+    -0.9568
+   ],
+   "open_deg": 88.0,
+   "seconds": 0.7
+  },
+  {
+   "node": "needle_speed",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.342,
+    0.9397
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 200
+  },
+  {
+   "node": "needle_rpm",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -0.342,
+    0.9397
+   ],
+   "open_deg": 250,
+   "seconds": 0.4,
+   "at_full": 8000
+  },
+  {
+   "node": "glass_fl",
+   "moves": "slide",
+   "axis": [
+    0.02,
+    -1.0,
+    0.0
+   ],
+   "open_m": 0.56,
+   "seconds": 3.0
+  },
+  {
+   "node": "glass_fr",
+   "moves": "slide",
+   "axis": [
+    -0.02,
+    -1.0,
+    0.0
+   ],
+   "open_m": 0.56,
+   "seconds": 3.0
+  },
+  {
+   "node": "cargo_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 90,
+   "seconds": 1.8
+  },
+  {
+   "node": "cargo_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 90,
+   "seconds": 1.8
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "door": "door_fl",
+   "door_opens_at": 0.7,
+   "door_closes_at": 4.38,
+   "length": 5.9,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_m": {
+   "door": "door_fl",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.7,
+   "length": 6.4,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "enter_driver_f": {
+   "door": "door_fl",
+   "door_opens_at": 0.7,
+   "door_closes_at": 4.38,
+   "length": 5.9,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "exit_driver_f": {
+   "door": "door_fl",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.7,
+   "length": 6.4,
+   "faces_deg": -90,
+   "seated": "cabDrive"
+  },
+  "enter_front_m": {
+   "door": "door_fr",
+   "door_opens_at": 0.7,
+   "door_closes_at": 4.38,
+   "length": 5.9,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "exit_front_m": {
+   "door": "door_fr",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.7,
+   "length": 6.4,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "enter_front_f": {
+   "door": "door_fr",
+   "door_opens_at": 0.7,
+   "door_closes_at": 4.38,
+   "length": 5.9,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  },
+  "exit_front_f": {
+   "door": "door_fr",
+   "door_opens_at": 0.55,
+   "door_closes_at": 4.7,
+   "length": 6.4,
+   "faces_deg": 90,
+   "seated": "cabRide"
+  }
+ },
+ "cabin_box": {
+  "middle": [
+   0,
+   1.7,
+   3.15
+  ],
+  "half": [
+   1.02,
+   0.78,
+   0.92
+  ]
+ },
+ "paints": [
+  {
+   "name": "Sand white",
+   "color": [
+    0.74,
+    0.745,
+    0.73
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Harbour blue",
+   "color": [
+    0.012,
+    0.075,
+    0.24
+   ],
+   "flake": 0.4
+  },
+  {
+   "name": "Guava red",
+   "color": [
+    0.33,
+    0.016,
+    0.016
+   ],
+   "flake": 0.35
+  },
+  {
+   "name": "Basalt grey",
+   "color": [
+    0.085,
+    0.09,
+    0.098
+   ],
+   "flake": 0.6
+  },
+  {
+   "name": "Cane green",
+   "color": [
+    0.02,
+    0.105,
+    0.055
+   ],
+   "flake": 0.4
+  },
+  {
+   "name": "Ipê yellow",
+   "color": [
+    0.64,
+    0.35,
+    0.02
+   ],
+   "flake": 0.2
+  },
+  {
+   "name": "Silver river",
+   "color": [
+    0.42,
+    0.43,
+    0.44
+   ],
+   "flake": 0.85
+  },
+  {
+   "name": "Clay orange",
+   "color": [
+    0.52,
+    0.13,
+    0.018
+   ],
+   "flake": 0.25
+  }
+ ],
+ "rims": [
+  {
+   "name": "Steel, silver",
+   "style": "steel",
+   "color": [
+    0.56,
+    0.57,
+    0.58
+   ]
+  },
+  {
+   "name": "Steel, white",
+   "style": "steel",
+   "color": [
+    0.78,
+    0.78,
+    0.76
+   ]
+  },
+  {
+   "name": "Steel, graphite",
+   "style": "steel",
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Graphite",
+   "leather": [
+    0.03,
+    0.03,
+    0.032
+   ],
+   "fabric": [
+    0.07,
+    0.075,
+    0.085
+   ],
+   "thread": [
+    0.3,
+    0.32,
+    0.36
+   ]
+  },
+  {
+   "name": "Earth",
+   "leather": [
+    0.075,
+    0.055,
+    0.042
+   ],
+   "fabric": [
+    0.15,
+    0.12,
+    0.09
+   ],
+   "thread": [
+    0.45,
+    0.36,
+    0.26
+   ]
+  },
+  {
+   "name": "Blue night",
+   "leather": [
+    0.026,
+    0.03,
+    0.042
+   ],
+   "fabric": [
+    0.04,
+    0.065,
+    0.12
+   ],
+   "thread": [
+    0.22,
+    0.34,
+    0.55
+   ]
+  }
+ ],
+ "liveries": [],
+ "shadow": [
+  6.492,
+  11.859
+ ]
+}

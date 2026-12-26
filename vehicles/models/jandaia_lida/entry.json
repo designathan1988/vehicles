@@ -1,0 +1,205 @@
+{
+ "id": "jandaia_lida",
+ "base": "moto",
+ "name": "Lida 160",
+ "brand": "Jandaia",
+ "parts": [
+  {
+   "node": "handlebar",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    0.8911,
+    -0.4538
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "wheel_f",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "stand",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.15
+   ],
+   "open_deg": -86,
+   "seconds": 0.5
+  },
+  {
+   "node": "box_lid",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 100,
+   "seconds": 0.8
+  }
+ ],
+ "boarding": {
+  "enter_driver_m": {
+   "length": 4.4,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 2.16,
+   "stand_folds_at": 3.1
+  },
+  "exit_driver_m": {
+   "length": 4.6,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 1.96,
+   "stand_drops_at": 1.1
+  },
+  "enter_driver_f": {
+   "length": 4.4,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 2.16,
+   "stand_folds_at": 3.1
+  },
+  "exit_driver_f": {
+   "length": 4.6,
+   "faces_deg": -90,
+   "seated": "motoRide",
+   "leg_over_at": 1.96,
+   "stand_drops_at": 1.1
+  }
+ },
+ "paints": [
+  {
+   "name": "Jandaia red",
+   "color": [
+    0.33,
+    0.01,
+    0.01
+   ],
+   "flake": 0.35
+  },
+  {
+   "name": "Work black",
+   "color": [
+    0.011,
+    0.012,
+    0.014
+   ],
+   "flake": 0.35
+  },
+  {
+   "name": "River blue",
+   "color": [
+    0.01,
+    0.06,
+    0.24
+   ],
+   "flake": 0.45
+  },
+  {
+   "name": "Lead grey",
+   "color": [
+    0.085,
+    0.09,
+    0.098
+   ],
+   "flake": 0.6
+  },
+  {
+   "name": "Fair white",
+   "color": [
+    0.7,
+    0.705,
+    0.695
+   ],
+   "flake": 0.05
+  }
+ ],
+ "rims": [
+  {
+   "name": "Black",
+   "style": "five",
+   "color": [
+    0.022,
+    0.022,
+    0.024
+   ]
+  },
+  {
+   "name": "Silver",
+   "style": "five",
+   "color": [
+    0.5,
+    0.51,
+    0.53
+   ]
+  }
+ ],
+ "interiors": [
+  {
+   "name": "Black",
+   "leather": [
+    0.022,
+    0.021,
+    0.021
+   ],
+   "fabric": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.05,
+    0.05,
+    0.05
+   ]
+  },
+  {
+   "name": "Red thread",
+   "leather": [
+    0.022,
+    0.021,
+    0.021
+   ],
+   "fabric": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.45,
+    0.03,
+    0.02
+   ]
+  }
+ ],
+ "liveries": [],
+ "licences": [
+  {
+   "what": "jandaia_lida: engine, frame, fork legs, swing arm, exhaust and wheel spokes, reworked from the model '125cc Naked Motorcycle'",
+   "source": "https://sketchfab.com/3d-models/c8c2a4c00c464c99969b1fc7503b14d2",
+   "licence": "CC-BY-4.0",
+   "holder": "drydoctoregg",
+   "changed": "only the mechanical parts are kept; scaled, straightened, thinned, given other materials; tank, covers, seat, tail, lamps, mudguards, controls, tyres, chain and box are new"
+  }
+ ]
+}

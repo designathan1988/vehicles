@@ -1,0 +1,426 @@
+{
+ "id": "train_middle",
+ "base": "train",
+ "name": "Serra 200",
+ "brand": "Paranoá Ferroviária",
+ "size": {
+  "length_m": 17.5,
+  "width_m": 2.9,
+  "height_m": 4.15,
+  "lowest_m": -0.029,
+  "outside": [
+   "gangway_front",
+   "coupler_unit_front",
+   "gangway_rear",
+   "coupler_unit_rear",
+   "pantograph"
+  ]
+ },
+ "rail": {
+  "gauge_m": 1.435,
+  "pitch_m": 18.0,
+  "floor_m": 1.15,
+  "platform_m": 1.1
+ },
+ "parts": [
+  {
+   "node": "door_l1a",
+   "moves": "slide",
+   "axis": [
+    0.0976,
+    0.0,
+    0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_l1"
+  },
+  {
+   "node": "door_l1b",
+   "moves": "slide",
+   "axis": [
+    0.0976,
+    0.0,
+    -0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_l1"
+  },
+  {
+   "node": "door_r1a",
+   "moves": "slide",
+   "axis": [
+    -0.0976,
+    0.0,
+    0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_r1"
+  },
+  {
+   "node": "door_r1b",
+   "moves": "slide",
+   "axis": [
+    -0.0976,
+    0.0,
+    -0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_r1"
+  },
+  {
+   "node": "door_l2a",
+   "moves": "slide",
+   "axis": [
+    0.0976,
+    0.0,
+    0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_l2"
+  },
+  {
+   "node": "door_l2b",
+   "moves": "slide",
+   "axis": [
+    0.0976,
+    0.0,
+    -0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_l2"
+  },
+  {
+   "node": "door_r2a",
+   "moves": "slide",
+   "axis": [
+    -0.0976,
+    0.0,
+    0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_r2"
+  },
+  {
+   "node": "door_r2b",
+   "moves": "slide",
+   "axis": [
+    -0.0976,
+    0.0,
+    -0.9952
+   ],
+   "open_m": 0.6149,
+   "seconds": 2.2,
+   "door": "door_r2"
+  },
+  {
+   "node": "bogie_f",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "wheel_f1",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_f2",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "bogie_r",
+   "moves": "steer",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": -1.0
+  },
+  {
+   "node": "wheel_r1",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "wheel_r2",
+   "moves": "wheel",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "steers": false
+  },
+  {
+   "node": "pantograph_lower",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 27.24,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "pantograph_upper",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 53.16,
+   "seconds": 4.0,
+   "group": "pantograph"
+  },
+  {
+   "node": "pantograph_head",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 25.91,
+   "seconds": 4.0,
+   "group": "pantograph"
+  }
+ ],
+ "points": [
+  "enter_door_l1",
+  "enter_door_r1",
+  "enter_door_l2",
+  "enter_door_r2",
+  "seat_01",
+  "seat_02",
+  "seat_03",
+  "seat_04",
+  "seat_05",
+  "seat_06",
+  "seat_07",
+  "seat_08",
+  "seat_09",
+  "seat_10",
+  "seat_11",
+  "seat_12",
+  "seat_13",
+  "seat_14",
+  "seat_15",
+  "seat_16",
+  "seat_17",
+  "seat_18",
+  "seat_19",
+  "seat_20",
+  "seat_21",
+  "seat_22",
+  "seat_23",
+  "seat_24",
+  "seat_25",
+  "seat_26",
+  "seat_27",
+  "seat_28",
+  "seat_29",
+  "seat_30",
+  "seat_31",
+  "seat_32",
+  "seat_33",
+  "seat_34",
+  "seat_35",
+  "seat_36",
+  "seat_37",
+  "seat_38",
+  "seat_39",
+  "seat_40",
+  "seat_41",
+  "seat_42",
+  "seat_43",
+  "seat_44",
+  "seat_45",
+  "seat_46",
+  "seat_47",
+  "seat_48",
+  "seat_49",
+  "seat_50",
+  "seat_51",
+  "seat_52",
+  "seat_53",
+  "seat_54",
+  "seat_55",
+  "seat_56",
+  "stand_01",
+  "stand_02",
+  "stand_03",
+  "stand_04",
+  "coupler_front",
+  "coupler_rear"
+ ],
+ "boarding": {},
+ "cabin_box": {
+  "middle": [
+   0,
+   2.3,
+   0
+  ],
+  "half": [
+   1.37,
+   1.18,
+   8.7
+  ]
+ },
+ "paints": [
+  {
+   "name": "Serra white",
+   "color": [
+    0.76,
+    0.77,
+    0.77
+   ],
+   "flake": 0.05
+  },
+  {
+   "name": "Silver mist",
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "flake": 0.7
+  },
+  {
+   "name": "Araucária green",
+   "color": [
+    0.018,
+    0.085,
+    0.05
+   ],
+   "flake": 0.3
+  },
+  {
+   "name": "Night blue",
+   "color": [
+    0.01,
+    0.025,
+    0.075
+   ],
+   "flake": 0.4
+  },
+  {
+   "name": "Pitanga red",
+   "color": [
+    0.32,
+    0.012,
+    0.012
+   ],
+   "flake": 0.2
+  }
+ ],
+ "rims": [],
+ "interiors": [
+  {
+   "name": "Serra blue",
+   "leather": [
+    0.16,
+    0.1,
+    0.055
+   ],
+   "fabric": [
+    0.022,
+    0.055,
+    0.13
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Moss",
+   "leather": [
+    0.05,
+    0.05,
+    0.052
+   ],
+   "fabric": [
+    0.05,
+    0.085,
+    0.045
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "fabric": [
+    0.06,
+    0.063,
+    0.07
+   ],
+   "thread": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ ],
+ "liveries": [
+  {
+   "name": "Trilhos da Serra",
+   "color": [
+    0.008,
+    0.045,
+    0.15
+   ]
+  }
+ ],
+ "licences": [
+  {
+   "what": "metro, train and tram: models, made by the generator in studio/generator (rail_*.py)",
+   "source": "made for this delivery",
+   "licence": "owned by the client",
+   "holder": "the client"
+  }
+ ],
+ "shadow": [
+  8.437,
+  23.042
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "id": "tapera_guainumbi",
+ "base": "helicopter",
+ "name": "Guainumbi",
+ "brand": "Taperá",
+ "size": {
+  "length_m": 8.4,
+  "width_m": 2.09,
+  "height_m": 2.77,
+  "tolerance_m": 0.03,
+  "outside": [
+   "rotor_main",
+   "rotor_tail"
+  ]
+ },
+ "rotor_m": 9.7,
+ "seat_clips": {
+  "seat_driver": "cabDrive",
+  "seat_front": "cabRide",
+  "seat_rear_l": "cabRide",
+  "seat_rear_c": "cabRide",
+  "seat_rear_r": "cabRide"
+ },
+ "lamps": [
+  "lamp_low",
+  "lamp_high",
+  "lamp_drl",
+  "lamp_tail",
+  "lamp_beacon",
+  "lamp_cabin"
+ ],
+ "cabin_box": {
+  "middle": [
+   0,
+   1.42,
+   2.85
+  ],
+  "half": [
+   0.83,
+   0.82,
+   1.33
+  ]
+ },
+ "paints": [
+  {
+   "name": "Ember red",
+   "color": [
+    0.42,
+    0.03,
+    0.014
+   ],
+   "flake": 0.35
+  },
+  {
+   "name": "Lagoon blue",
+   "color": [
+    0.01,
+    0.085,
+    0.23
+   ],
+   "flake": 0.5
+  },
+  {
+   "name": "White",
+   "color": [
+    0.74,
+    0.75,
+    0.75
+   ],
+   "flake": 0.03
+  },
+  {
+   "name": "Graphite",
+   "color": [
+    0.07,
+    0.075,
+    0.082
+   ],
+   "flake": 0.65
+  },
+  {
+   "name": "Forest",
+   "color": [
+    0.02,
+    0.085,
+    0.05
+   ],
+   "flake": 0.45
+  }
+ ],
+ "rims": [
+  {
+   "name": "Grey",
+   "style": "aircraft",
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ]
+  }
+ ],
+ "liveries": [],
+ "interiors": [
+  {
+   "name": "Sand",
+   "leather": [
+    0.3,
+    0.23,
+    0.16
+   ],
+   "fabric": [
+    0.2,
+    0.17,
+    0.13
+   ],
+   "thread": [
+    0.55,
+    0.48,
+    0.38
+   ]
+  },
+  {
+   "name": "Graphite",
+   "leather": [
+    0.026,
+    0.025,
+    0.026
+   ],
+   "fabric": [
+    0.055,
+    0.057,
+    0.063
+   ],
+   "thread": [
+    0.34,
+    0.33,
+    0.31
+   ]
+  },
+  {
+   "name": "Terracotta",
+   "leather": [
+    0.2,
+    0.062,
+    0.03
+   ],
+   "fabric": [
+    0.055,
+    0.05,
+    0.05
+   ],
+   "thread": [
+    0.45,
+    0.16,
+    0.08
+   ]
+  }
+ ],
+ "licences": [
+  {
+   "what": "aircraft models: hulls, wings, engines, cabins and instruments",
+   "source": "made for this delivery by the generator in studio/generator/aircraft",
+   "licence": "owned by the client",
+   "holder": "the client"
+  }
+ ],
+ "parts": [
+  {
+   "node": "door_l1",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 74,
+   "seconds": 1.0
+  },
+  {
+   "node": "door_l2",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "open_deg": 74,
+   "seconds": 1.0
+  },
+  {
+   "node": "door_r1",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 74,
+   "seconds": 1.0
+  },
+  {
+   "node": "door_r2",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "open_deg": 74,
+   "seconds": 1.0
+  },
+  {
+   "node": "cargo_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 100,
+   "seconds": 0.9
+  },
+  {
+   "node": "cargo_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 100,
+   "seconds": 0.9
+  },
+  {
+   "node": "wiper_l",
+   "moves": "hinge",
+   "axis": [
+    -0.1259,
+    -0.4524,
+    -0.8829
+   ],
+   "open_deg": 64,
+   "seconds": 0.7,
+   "only": "close"
+  },
+  {
+   "node": "wiper_r",
+   "moves": "hinge",
+   "axis": [
+    -0.1259,
+    0.4524,
+    0.8829
+   ],
+   "open_deg": 64,
+   "seconds": 0.7,
+   "only": "close"
+  },
+  {
+   "node": "engine_door_l",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "open_deg": 100,
+   "seconds": 0.9
+  },
+  {
+   "node": "engine_door_r",
+   "moves": "hinge",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "open_deg": 100,
+   "seconds": 0.9
+  },
+  {
+   "node": "rotor_main",
+   "moves": "spin",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0
+  },
+  {
+   "node": "rotor_tail",
+   "moves": "spin",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 5.0
+  },
+  {
+   "node": "stick_l",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 9.0,
+   "seconds": 0.4
+  },
+  {
+   "node": "collective_l",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 24,
+   "seconds": 0.6,
+   "apart": true
+  },
+  {
+   "node": "stick_r",
+   "moves": "hinge",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 9.0,
+   "seconds": 0.4
+  },
+  {
+   "node": "collective_r",
+   "moves": "hinge",
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "open_deg": 24,
+   "seconds": 0.6,
+   "apart": true
+  }
+ ],
+ "points": [
+  "exhaust_1",
+  "light_low_l",
+  "light_low_r",
+  "seat_driver",
+  "grip_r",
+  "grip_l",
+  "seat_front",
+  "seat_rear_l",
+  "seat_rear_c",
+  "seat_rear_r",
+  "enter_door_l1",
+  "enter_door_l2",
+  "enter_door_r1",
+  "enter_door_r2",
+  "cargo"
+ ],
+ "shadow": [
+  12.221,
+  12.485
+ ]
+}
